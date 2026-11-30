@@ -12,7 +12,7 @@ geschrieben, alle anderen erzeugt `werkzeug/make_workouts.py` — dort ändern, 
 | VO2max 30/15 3x10 (KW46) | `vo2max_30-15_3x10_312w.zwo` | 58:30 min | 3 × 10 × 30/15 bei 312 W | 65 |
 | VO2max 30/15 3x13 (KW48) | `vo2max_30-15_3x13_312w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 312 W | 76 |
 | VO2max 30/15 3x13 (KW49) | `vo2max_30-15_3x13_317w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 317 W | 78 |
-| VO2max 30/15 3x13 (KW50) | `vo2max_30-15_3x13_322w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 322 W | 80 |
+| VO2max 30/15 3x13 (KW50) | `vo2max_30-15_3x13_305w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 305 W | 74 |
 | VO2max 30/15 3x13 (KW51) | `vo2max_30-15_3x13_327w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 327 W | 82 |
 | VO2max 30/15 3x13 (KW01–07) | `vo2max_30-15_3x13_332w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 332 W | 84 |
 | VO2max 5x4 min (KW03, 06) | `vo2max_5x4.zwo` | 66 min | 5 × 4 min bei 300 W | 80 |

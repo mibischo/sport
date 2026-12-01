@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 30.11.2026
+Stand: 01.12.2026
 
 ## Kennzahlen
 
@@ -31,14 +31,17 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 27.11.: +120 kg 4×5, „genau gepasst“, RPE 5 | 01.12.: +125 kg 4×5 |
-| RDL | 60 kg 3×5, nicht schwer (27.11.) | 65 kg 3×5 |
-| Einbeinige Kniebeuge (Bulgarian) | 2×18 kg 3×6, nicht schwer (27.11.) | 2×20 kg 3×6, symmetrische Last |
-| Leg Curl | 25 kg 3×10 (27.11.); 30 kg war zu schwer | 3×12, dann 30 kg |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 27.11.: +120 kg 4×5. 01.12.: +125 kg 5/5/4/5, RPE 6 | 04.12.: +125 kg 4×5, dann +130 |
+| RDL | 65 kg 3×5, nicht schwer, Rücken ok (01.12.) | 70 kg 3×5 |
+| Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6, gut anstrengend, v. a. 3. Satz (01.12.) | 2×20 kg halten |
+| Leg Curl | 25 kg 3×12 (01.12.) | 30 kg 3×10 |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 
 ## Gesundheit
+
+- **01.12.:** Ruhepuls 55, HRV 40 (Vortag 50 / 49). Kinder krank seit 29.11. (Fieber, Halsweh) → beobachten.
+- **Notizen zur Einheit** schreibt der Nutzer teils als Kommentar zur Aktivität statt in die Beschreibung: `/activity/<id>/messages` mitlesen.
 
 - **Rücken:** Am 27.10. bei der Kniebeuge zu tief, am 31.10. verschlimmert (60 kg + Satz mehr). Abklingend, seit ca. 15.11. morgens ruhig. RDL seit 17.11. wieder schmerzfrei. Warnzeichen: Ziehen in den Bauch, Schmerz in Ruhe, einseitig stechend.
 - **Krankheit:** 10.–22.10. (13 Tage ohne Training).

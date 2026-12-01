@@ -57,6 +57,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - Wochentag-Slots im Plangenerator (push_events.py) sind noch Kraft Mo / Key Di; im Kalender stehen bis 22.03.2027 Key Mo / Kraft Di. Frühjahrswochen ab KW 13 noch nicht getauscht.
 - Spiroergometrie mit Laktat: Ende Februar / März 2027.
 
+- Kraft: bis KW 11 (Mitte März 2027) 2× pro Woche Maximalkraft (Di + Fr), Entlastungswochen 1×; Erhaltung 1× erst ab der Saison.
+
 ## Termine
 
 - 27.–29.11. Ausflug (Venedig), 29.11. optional locker

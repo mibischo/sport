@@ -305,7 +305,7 @@ VO = [(1, r3015(3, 13, 332), schwelle(3, 12), lang(2, 30),
       (7, r3015(3, 13, 332), schwelle(3, 15), lang(3, 0),
        "Hoechste Belastung des Winters. Danach kommt nichts Haerteres mehr bis April.")]
 for w, k1, k2, lg, fok in VO:
-    add(2027, w, "vo2", [k1, k2, lg, z2(60), locker(50), KRAFT(45, K_ERH)], fok)
+    add(2027, w, "vo2", [k1, k2, lg, locker(50), KRAFT(55, K_MAX), KRAFT(55, K_MAX)], fok)
 add(2027, 4, "rec", [vo2(2, 4, "105"), z2(90), z2(75), locker(60), KRAFT(45, K_ERH)],
     "Entlastung. Kein harter Reiz — die Anpassung passiert genau jetzt.")
 add(2027, 8, "rec",
@@ -317,12 +317,12 @@ add(2027, 8, "rec",
     "Entlastung plus Retest. Misst, was der VO2-Block gebracht hat.")
 
 # ---------- Phase 4: Uebergang Strasse ----------
-add(2027, 9, "str", [schwelle(2, 20), lang(3, 0, indoor=True), z2(90), locker(60), KRAFT(45, K_ERH)],
+add(2027, 9, "str", [schwelle(2, 20), lang(3, 0, indoor=True), z2(90), locker(60), KRAFT(55, K_MAX), KRAFT(55, K_MAX)],
     "Intensitaet von VO2 zurueck auf Schwelle. Noch komplett indoor planbar — Maerz ist in "
     "Kaernten unzuverlaessig (2026: zwei Outdoor-Fahrten, 2025: null).")
-add(2027, 10, "str", [schwelle(3, 15), lang(3, 30, indoor=True), z2(90), locker(60), KRAFT(45, K_ERH)],
+add(2027, 10, "str", [schwelle(3, 15), lang(3, 30, indoor=True), z2(90), locker(60), KRAFT(55, K_MAX), KRAFT(55, K_MAX)],
     "Jede Ausfahrt, die das Wetter hergibt, wird outdoor gefahren — aber nichts haengt davon ab.")
-add(2027, 11, "str", [ss(3, 20), lang(3, 30, carbs=90, indoor=True), z2(90), locker(60), KRAFT(45, K_ERH)],
+add(2027, 11, "str", [ss(3, 20), lang(3, 30, carbs=90, indoor=True), z2(90), locker(60), KRAFT(55, K_MAX), KRAFT(55, K_MAX)],
     "Hoechstes Wochenvolumen des Winters. Sobald es draussen geht: Intervalle an den Berg verlegen.")
 add(2027, 12, "rec", [ss(2, 15), z2(90), z2(75), locker(60), KRAFT(45, K_ERH)],
     "Entlastung vor der ersten 4-Stunden-Fahrt.")

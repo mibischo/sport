@@ -10,7 +10,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Wochen | Einheiten | Radstunden | Kraftstunden | TSS |
 |---|---|---|---|---|
-| 40 | 210 | 293 h | 36 h | 16394 |
+| 40 | 213 | 287 h | 46 h | 16496 |
 
 ## KW 37/2026 · 7.9.–13.9.
 
@@ -381,16 +381,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 01/2027 · 4.1.–10.1.
 
-*Konzentrierter VO2-Block* — Rad 6:46 h · Kraft 0:45 h · **394 TSS**
+*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:50 h · **390 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | Schwelle 3x12 min | 1:11 | 90 | **KEY** |
 | Long Endurance 2:30 | 2:30 | 122 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > VO2-Block. Die 30/15 bleiben das Hauptformat, Startwert 332 W; nach dem Test am 29.12. anpassen. Zielwatt nur anheben, wenn in der Woche davor alle Wiederholungen sauber waren.
 
@@ -404,16 +404,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 02/2027 · 11.1.–17.1.
 
-*Konzentrierter VO2-Block* — Rad 6:46 h · Kraft 0:45 h · **394 TSS**
+*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:50 h · **390 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | Schwelle 3x12 min | 1:11 | 90 | **KEY** |
 | Long Endurance 2:30 | 2:30 | 122 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Gleiche Einheit wie in KW01. Wenn der letzte Satz nicht mehr auf Zielwatt geht, war die Vorgabe zu hoch.
 
@@ -427,16 +427,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 03/2027 · 18.1.–24.1.
 
-*Konzentrierter VO2-Block* — Rad 7:05 h · Kraft 0:45 h · **414 TSS**
+*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:50 h · **410 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | VO2max 5x4 min | 1:15 | 97 | **KEY** |
 | Long Endurance 2:45 | 2:45 | 135 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Beide Keys jetzt VO2 — die härteste Woche des Blocks. Eine Einheit 30/15, eine mit langen Intervallen: die liegen näher am 5-Min-Test und zeigen den Fortschritt direkter.
 
@@ -470,16 +470,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 05/2027 · 1.2.–7.2.
 
-*Konzentrierter VO2-Block* — Rad 7:10 h · Kraft 0:45 h · **418 TSS**
+*Konzentrierter VO2-Block* — Rad 6:10 h · Kraft 1:50 h · **414 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | Schwelle 3x15 min | 1:20 | 101 | **KEY** |
 | Long Endurance 2:45 | 2:45 | 135 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Nach der Entlastung wieder 30/15, die Schwelle wächst auf 3x15 min.
 
@@ -493,16 +493,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 06/2027 · 8.2.–14.2.
 
-*Konzentrierter VO2-Block* — Rad 7:05 h · Kraft 0:45 h · **414 TSS**
+*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:50 h · **410 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | VO2max 5x4 min | 1:15 | 97 | **KEY** |
 | Long Endurance 2:45 | 2:45 | 135 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Februar. Letztes Jahr null Trainingstage in diesem Monat. Mindestziel: 16.
 
@@ -516,16 +516,16 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 07/2027 · 15.2.–21.2.
 
-*Konzentrierter VO2-Block* — Rad 7:25 h · Kraft 0:45 h · **430 TSS**
+*Konzentrierter VO2-Block* — Rad 6:25 h · Kraft 1:50 h · **426 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
 | Schwelle 3x15 min | 1:20 | 101 | **KEY** |
 | Long Endurance 3:00 | 3:00 | 147 |  |
-| Z2 Grundlage | 1:00 | 46 |  |
 | Recovery | 0:50 | 25 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Höchste Belastung des Winters. Danach kommt nichts Härteres mehr bis April.
 
@@ -559,7 +559,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 09/2027 · 1.3.–7.3.
 
-*Übergang zur Straße* — Rad 6:40 h · Kraft 0:45 h · **348 TSS**
+*Übergang zur Straße* — Rad 6:40 h · Kraft 1:50 h · **390 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -567,7 +567,8 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 3:00 | 3:00 | 147 |  |
 | Z2 Grundlage | 1:30 | 69 |  |
 | Recovery | 1:00 | 30 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Intensität von VO2 zurück auf Schwelle. Noch komplett indoor planbar — März ist in Kärnten unzuverlässig (2026: zwei Outdoor-Fahrten, 2025: null).
 
@@ -579,7 +580,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 10/2027 · 8.3.–14.3.
 
-*Übergang zur Straße* — Rad 7:20 h · Kraft 0:45 h · **385 TSS**
+*Übergang zur Straße* — Rad 7:20 h · Kraft 1:50 h · **427 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -587,7 +588,8 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 3:30 | 3:30 | 171 |  |
 | Z2 Grundlage | 1:30 | 69 |  |
 | Recovery | 1:00 | 30 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Jede Ausfahrt, die das Wetter hergibt, wird outdoor gefahren — aber nichts hängt davon ab.
 
@@ -599,7 +601,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 11/2027 · 15.3.–21.3.
 
-*Übergang zur Straße* — Rad 7:35 h · Kraft 0:45 h · **398 TSS**
+*Übergang zur Straße* — Rad 7:35 h · Kraft 1:50 h · **440 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -607,7 +609,8 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 3:30 | 3:30 | 171 |  |
 | Z2 Grundlage | 1:30 | 69 |  |
 | Recovery | 1:00 | 30 |  |
-| Krafttraining | 0:45 | 14 |  |
+| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:55 | 28 |  |
 
 > Höchstes Wochenvolumen des Winters. Sobald es draussen geht: Intervalle an den Berg verlegen.
 

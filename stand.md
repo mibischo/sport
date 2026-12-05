@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 01.12.2026
+Stand: 05.12.2026
 
 ## Kennzahlen
 
@@ -41,6 +41,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 ## Gesundheit
 
 - **01.12.:** Ruhepuls 55, HRV 40 (Vortag 50 / 49). Kinder krank seit 29.11. (Fieber, Halsweh) → beobachten.
+- **Erkältung 02.–05.12.:** Halskratzen, Schnupfen, Nebenhöhlendruck, Schleimhusten; Medikamente 03.–04.12. Kein Training 03.–05.12. Ruhepuls 05.12. wieder 52, HRV 43.
+- **Wiedereinstieg:** 06.12. 45 min locker, 07.12. Z2 60, 08.12. Kraft moderat (+120 3×5), 10.12. VO2 3×13 @305 (statt Schwelle), 11.12. Kraft normal.
 - **Notizen zur Einheit** schreibt der Nutzer teils als Kommentar zur Aktivität statt in die Beschreibung: `/activity/<id>/messages` mitlesen.
 
 - **Rücken:** Am 27.10. bei der Kniebeuge zu tief, am 31.10. verschlimmert (60 kg + Satz mehr). Abklingend, seit ca. 15.11. morgens ruhig. RDL seit 17.11. wieder schmerzfrei. Warnzeichen: Ziehen in den Bauch, Schmerz in Ruhe, einseitig stechend.

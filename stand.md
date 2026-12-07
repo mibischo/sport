@@ -24,7 +24,7 @@ Stand: 07.12.2026
 - **Sweetspot:** 26.11. 3×15 bei 246 W komplett, HF 169/174/174, Kadenz im 3. Intervall auf 92 gefallen (Muskelkater vom 5RM-Test). Ab 03.12. Schwelle 3×12.
 - **Z2:** 22.11. 90 min 166 W, HF 142, Entkopplung −1,3 %. Längste Fahrt der Saison 3:59 h (04.10., Nassfeld).
 - **Test 29.12.:** 2×20 Free Ride als Workout im Kalender. Nach 2× krank und Rückenpause Erwartung 262–273 W im besseren Intervall (Sept.: 281 W), FTP ca. 250–264 W. Start mit 260–265 W, nach 10 min steigern. Verschieben, wenn bis dahin wieder krank oder Ruhepuls-Ampel an.
-- **KW 51 prüfen:** Im Plantext stehen 30/15 @327 W; nach der Stufenregel höchstens 310 W (wenn 305 W am 10.12. sauber). Schwelle 3×12 eher 250–260 W statt 260–271 W. Kalender noch nicht geändert (API-Key fehlte).
+- **KW 51 (im Kalender):** 30/15 3×13 @310 W (14.12.) – nur wenn am 10.12. alle 39 bei 305 W sauber waren, sonst in MyWhoosh auf 305 W stellen. Schwelle 3×12 @255 W (17.12.).
 
 ## Kraft
 

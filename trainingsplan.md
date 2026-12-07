@@ -10,7 +10,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Wochen | Einheiten | Radstunden | Kraftstunden | TSS |
 |---|---|---|---|---|
-| 40 | 213 | 287 h | 46 h | 16496 |
+| 40 | 213 | 287 h | 46 h | 16491 |
 
 ## KW 37/2026 · 7.9.–13.9.
 
@@ -317,12 +317,12 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 51/2026 · 14.12.–20.12.
 
-*Grundlage, Kraft und erste VO2-Reize* — Rad 6:26 h · Kraft 1:50 h · **420 TSS**
+*Grundlage, Kraft und erste VO2-Reize* — Rad 6:26 h · Kraft 1:50 h · **415 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
-| Schwelle 3x12 min | 1:11 | 90 | **KEY** |
+| Schwelle 3x12 min | 1:11 | 85 | **KEY** |
 | Long Endurance 3:00 | 3:00 | 147 |  |
 | Recovery | 1:00 | 30 |  |
 | Krafttraining | 0:55 | 28 |  |
@@ -332,9 +332,9 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 327 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_327w.zwo
+**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 310 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_310w.zwo
 
-**Schwelle 3x12 min** — Einfahren 20 min. 3x12 min bei 96-100 % FTP (260-271 W), 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x12.zwo
+**Schwelle 3x12 min** — Einfahren 20 min. 3x12 min bei 255 W, 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x12_255w.zwo
 
 </details>
 
@@ -375,7 +375,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**TEST 2x20 min all-out** — Der zweite echte Test des Winters. Einfahren 20 min inkl. 2x1 min Steigerung. Dann 2x20 min ALLES, 10 min lockere Pause dazwischen. Gleichmäßig anfangen - das erste Intervall soll nicht schneller sein als das zweite. Indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. ZWECK: Der 20-Minuten-Punkt deiner Powerkurve stammt bisher als Nebenprodukt aus dem 30-Min-Test. Hier bekommst du einen echten Maximalwert und eine unabhängige FTP-Bestätigung - mit diesem Wert läuft der ganze VO2-Block im Januar und Februar. AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung 285-300 W im Intervall, also FTP 275-290. Workout-Datei: workouts/test_2x20.zwo
+**TEST 2x20 min all-out** — Der zweite echte Test des Winters. Einfahren 20 min inkl. 2x1 min Steigerung. Dann 2x20 min ALLES, 10 min lockere Pause dazwischen. Gleichmäßig anfangen - das erste Intervall soll nicht schneller sein als das zweite. Indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. ZWECK: Der 20-Minuten-Punkt deiner Powerkurve stammt bisher als Nebenprodukt aus dem 30-Min-Test. Hier bekommst du einen echten Maximalwert und eine unabhängige FTP-Bestätigung - mit diesem Wert läuft der ganze VO2-Block im Januar und Februar. AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung nach zwei Infekten und Rückenpause: 262-273 W im besseren Intervall, FTP ca. 250-264 W (Sept.: 281 W / 271 W). Start mit 260-265 W, erst nach 10 min steigern; das zweite Intervall mit dem Schnitt des ersten beginnen. Letzte Beinkraft spätestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an. Workout-Datei: workouts/test_2x20.zwo
 
 </details>
 

@@ -92,16 +92,18 @@ def sweetspot(n, minuten):
               % (n, minuten, w(SWEETSPOT), round(SWEETSPOT * 100))))
 
 
-def schwelle(n, minuten):
+def schwelle(n, minuten, watt=None):
+    p = watt / FTP if watt else SCHWELLE
+    datei = 'schwelle_%dx%d' % (n, minuten) + ('_%dw' % watt if watt else '')
     return intervalle(
-        'schwelle_%dx%d' % (n, minuten), 'Schwelle %dx%d' % (n, minuten),
-        'Schwelle %dx%d min' % (n, minuten), 'Schwelle', n, minuten, SCHWELLE,
+        datei, 'Schwelle %dx%d' % (n, minuten),
+        'Schwelle %dx%d min' % (n, minuten), 'Schwelle', n, minuten, p,
         text=('Schwelle: %d × %d Minuten bei %d W (%d %% der FTP), dazwischen 5 Minuten locker.\n'
               'Im ERG-Modus, Trittfrequenz 85–95. Hart, aber gleichmäßig durchzufahren (RPE 7).\n'
               'Wird ein Intervall im ERG-Modus zu schwer, die Trittfrequenz hoch halten; fällt sie\n'
               'unter 80 und kommt nicht mehr hoch, das Intervall beenden und locker weiterfahren.\n'
               'Flasche mit 40–60 g Kohlenhydraten, ab dem Einfahren trinken.'
-              % (n, minuten, w(SCHWELLE), round(SCHWELLE * 100))))
+              % (n, minuten, w(p), round(p * 100))))
 
 
 def vo2_lang(n, minuten, p, plan):
@@ -246,7 +248,8 @@ def test_2x20():
                      'zeigt keine Vorgabe. Vorher „Gradient Feel“ auf 0 % stellen, dann bleibt der\n'
                      'Widerstand gleichmäßig.\n\n'
                      'Gleichmäßig anfangen: Das erste Intervall soll nicht schneller sein als das zweite.\n'
-                     'Erwartung 285–300 W im Intervall. FTP = Schnitt des besseren Intervalls × 0,95 bis 0,97.\n'
+                     'Erwartung 262–273 W im besseren Intervall (nach 2 Infekten und Rückenpause). Start mit\n'
+                     '260–265 W, erst nach 10 Minuten steigern. FTP = Schnitt des besseren Intervalls × 0,95 bis 0,97.\n'
                      'Gleiches Setup wie beim 5-Minuten-Test: Tageszeit, Lüfter, Verpflegung.')}
 
 
@@ -258,12 +261,12 @@ def alle():
         r3015(3, 13, 312, 'VO2max 30/15 3x13 (KW48)'),
         r3015(3, 13, 317, 'VO2max 30/15 3x13 (KW49)'),
         r3015(3, 13, 305, 'VO2max 30/15 3x13 (KW50)'),
-        r3015(3, 13, 327, 'VO2max 30/15 3x13 (KW51)'),
+        r3015(3, 13, 310, 'VO2max 30/15 3x13 (KW51)'),
         r3015(3, 13, 332, 'VO2max 30/15 3x13 (KW01–07)'),
         vo2_lang(5, 4, anteil(300), 'VO2max 5x4 min (KW03, 06)'),
         vo2_lang(2, 4, 1.05, 'VO2max 2x4 min (KW04)'),
         sweetspot(2, 12), sweetspot(2, 15), sweetspot(2, 20), sweetspot(3, 15), sweetspot(3, 20),
-        schwelle(3, 12), schwelle(3, 15), schwelle(2, 20),
+        schwelle(3, 12), schwelle(3, 12, watt=255), schwelle(3, 15), schwelle(2, 20),
         grundlage(60), grundlage(75), grundlage(90),
         locker(45), locker(50), locker(60),
         lang(2, 30), lang(2, 45), lang(3, 0), lang(3, 15), lang(3, 30),

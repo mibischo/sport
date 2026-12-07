@@ -84,8 +84,12 @@ def ss(reps, dauer, mins=None):
              "Sollte sich zaeh, aber kontrollierbar anfuehlen - RPE 5-6." % (reps, dauer), key=True)
 
 
-def schwelle(reps, dauer, mins=None):
+def schwelle(reps, dauer, mins=None, watt=None):
     mins = mins or (25 + reps * dauer + (reps - 1) * 5)
+    if watt:   # feste Vorgabe, z. B. nach Ausfaellen unter der FTP-Schwelle
+        return S("Schwelle %dx%d min" % (reps, dauer), mins, 0.85,
+                 "Einfahren 20 min. %dx%d min bei %d W, 5 min Pause. Ausfahren 10 min. "
+                 "Workout-Datei: workouts/schwelle_%dx%d_%dw.zwo" % (reps, dauer, watt, reps, dauer, watt), key=True)
     return S("Schwelle %dx%d min" % (reps, dauer), mins, 0.87,
              "Einfahren 20 min. %dx%d min bei 96-100 %% FTP (260-271 W), 5 min Pause. "
              "Ausfahren 10 min." % (reps, dauer), key=True)
@@ -260,7 +264,7 @@ for w, k1, k2, lg, fok in GR:
 add(2026, 47, "rec", [ss(2, 12), z2(90), z2(75), locker(60), KRAFT(45, K_MAX)],
     "Entlastungswoche: Intensitaet runter, Volumen nur moderat. Rund 65 % der Belastungswoche - "
     "tiefer waere kontraproduktiv, weil die CTL sonst staerker faellt, als der Block sie aufbaut.")
-add(2026, 51, "grund", [r3015(3, 13, 327), schwelle(3, 12), lang(3, 0), locker(60),
+add(2026, 51, "grund", [r3015(3, 13, 310), schwelle(3, 12, watt=255), lang(3, 0), locker(60),
                         KRAFT(55, K_MAX), KRAFT(55, K_MAX)],
     "Letzte volle Belastungswoche des Grundlagenblocks (14.-20.12.). Danach kommt die "
     "Weihnachtsentlastung - und in der Woche darauf der Test.")
@@ -282,8 +286,11 @@ add(2026, 53, "mess", [
       "ZWECK: Der 20-Minuten-Punkt deiner Powerkurve stammt bisher als Nebenprodukt aus "
       "dem 30-Min-Test. Hier bekommst du einen echten Maximalwert und eine unabhaengige "
       "FTP-Bestaetigung - mit diesem Wert laeuft der ganze VO2-Block im Januar und Februar. "
-      "AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung "
-      "285-300 W im Intervall, also FTP 275-290.", key=True),
+      "AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung nach "
+      "zwei Infekten und Rueckenpause: 262-273 W im besseren Intervall, FTP ca. 250-264 W "
+      "(Sept.: 281 W / 271 W). Start mit 260-265 W, erst nach 10 min steigern; das zweite "
+      "Intervall mit dem Schnitt des ersten beginnen. Letzte Beinkraft spaetestens 26.12. "
+      "Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an.", key=True),
     lang(2, 30), z2(75), locker(60), KRAFT(45, K_MAX)],
     "Testwoche zwischen den Jahren (28.12.-03.01.). Bewusst hier: nach der Weihnachtswoche "
     "bist du frisch (TSB projiziert +8 bis +12), aber noch nicht abgestumpft. Am Blockende "

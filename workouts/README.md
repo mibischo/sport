@@ -13,7 +13,7 @@ geschrieben, alle anderen erzeugt `werkzeug/make_workouts.py` — dort ändern, 
 | VO2max 30/15 3x13 (KW48) | `vo2max_30-15_3x13_312w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 312 W | 76 |
 | VO2max 30/15 3x13 (KW49) | `vo2max_30-15_3x13_317w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 317 W | 78 |
 | VO2max 30/15 3x13 (KW50) | `vo2max_30-15_3x13_305w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 305 W | 74 |
-| VO2max 30/15 3x13 (KW51) | `vo2max_30-15_3x13_327w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 327 W | 82 |
+| VO2max 30/15 3x13 (KW51) | `vo2max_30-15_3x13_310w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 310 W | 76 |
 | VO2max 30/15 3x13 (KW01–07) | `vo2max_30-15_3x13_332w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 332 W | 84 |
 | VO2max 5x4 min (KW03, 06) | `vo2max_5x4.zwo` | 66 min | 5 × 4 min bei 300 W | 80 |
 | VO2max 2x4 min (KW04) | `vo2max_2x4.zwo` | 42 min | 2 × 4 min bei 285 W | 41 |
@@ -23,6 +23,7 @@ geschrieben, alle anderen erzeugt `werkzeug/make_workouts.py` — dort ändern, 
 | Sweetspot 3x15 min | `sweetspot_3x15.zwo` | 80 min | 3 × 15 min bei 247 W | 89 |
 | Sweetspot 3x20 min | `sweetspot_3x20.zwo` | 95 min | 3 × 20 min bei 247 W | 110 |
 | Schwelle 3x12 min | `schwelle_3x12.zwo` | 71 min | 3 × 12 min bei 263 W | 85 |
+| Schwelle 3x12 min | `schwelle_3x12_255w.zwo` | 71 min | 3 × 12 min bei 255 W | 81 |
 | Schwelle 3x15 min | `schwelle_3x15.zwo` | 80 min | 3 × 15 min bei 263 W | 100 |
 | Schwelle 2x20 min | `schwelle_2x20.zwo` | 70 min | 2 × 20 min bei 263 W | 88 |
 | Z2 Grundlage (60 min) | `z2_60min.zwo` | 60 min | 168–176 W im Wechsel | 38 |

@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 05.12.2026
+Stand: 07.12.2026
 
 ## Kennzahlen
 
@@ -31,10 +31,10 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 27.11.: +120 kg 4×5. 01.12.: +125 kg 5/5/4/5, RPE 6 | 04.12.: +125 kg 4×5, dann +130 |
-| RDL | 65 kg 3×5, nicht schwer, Rücken ok (01.12.) | 70 kg 3×5 |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. 07.12. (nach Infekt): +120 kg 3×5, „schwer genug“, v. a. außen im Oberschenkel gespürt | 11.12.: +120 kg 4×5, dann +125 |
+| RDL | 65 kg 3×6 (07.12.) | 70 kg 3×5 |
 | Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6, gut anstrengend, v. a. 3. Satz (01.12.) | 2×20 kg halten |
-| Leg Curl | 25 kg 3×12 (01.12.) | 30 kg 3×10 |
+| Leg Curl | 25 kg 3×12 (01.12., 07.12.) | 30 kg 3×10 |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 
@@ -42,7 +42,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 - **01.12.:** Ruhepuls 55, HRV 40 (Vortag 50 / 49). Kinder krank seit 29.11. (Fieber, Halsweh) → beobachten.
 - **Erkältung 02.–05.12.:** Halskratzen, Schnupfen, Nebenhöhlendruck, Schleimhusten; Medikamente 03.–04.12. Kein Training 03.–05.12. Ruhepuls 05.12. wieder 52, HRV 43.
-- **Wiedereinstieg:** 06.12. 45 min locker, 07.12. Z2 60, 08.12. Kraft moderat (+120 3×5), 10.12. VO2 3×13 @305 (statt Schwelle), 11.12. Kraft normal.
+- **Wiedereinstieg:** 06.12. 45 min locker (Ruhepuls 51, HRV 51, Erkältung weg), 07.12. Kraft moderat, 08.12. Z2, 07.12. Z2 60, 08.12. Kraft moderat (+120 3×5), 10.12. VO2 3×13 @305 (statt Schwelle), 11.12. Kraft normal.
 - **Notizen zur Einheit** schreibt der Nutzer teils als Kommentar zur Aktivität statt in die Beschreibung: `/activity/<id>/messages` mitlesen.
 
 - **Rücken:** Am 27.10. bei der Kniebeuge zu tief, am 31.10. verschlimmert (60 kg + Satz mehr). Abklingend, seit ca. 15.11. morgens ruhig. RDL seit 17.11. wieder schmerzfrei. Warnzeichen: Ziehen in den Bauch, Schmerz in Ruhe, einseitig stechend.

@@ -23,7 +23,8 @@ Stand: 07.12.2026
 - **VO2 30/15:** 23.11. 3×13 @312 → 30/39 (13/11/6), schlechte Nacht. 30.11. 3×13 @310 → 29/39 (13/9/7) trotz guter Erholung (Ruhepuls 50, 10 h Schlaf), RPE 8, Gefühl schlecht; knapp 16 min ≥ 175 bpm. **07.12.: 3×13 @305 W**, Ziel alle 39 Wdh. Danach in 5-W-Schritten.
 - **Sweetspot:** 26.11. 3×15 bei 246 W komplett, HF 169/174/174, Kadenz im 3. Intervall auf 92 gefallen (Muskelkater vom 5RM-Test). Ab 03.12. Schwelle 3×12.
 - **Z2:** 22.11. 90 min 166 W, HF 142, Entkopplung −1,3 %. Längste Fahrt der Saison 3:59 h (04.10., Nassfeld).
-- **Test 29.12.:** 2×20 Free Ride als Workout im Kalender. Start realistisch mit 270–275 W, nicht mit den 285–300 W aus dem Plantext.
+- **Test 29.12.:** 2×20 Free Ride als Workout im Kalender. Nach 2× krank und Rückenpause Erwartung 262–273 W im besseren Intervall (Sept.: 281 W), FTP ca. 250–264 W. Start mit 260–265 W, nach 10 min steigern. Verschieben, wenn bis dahin wieder krank oder Ruhepuls-Ampel an.
+- **KW 51 prüfen:** Im Plantext stehen 30/15 @327 W; nach der Stufenregel höchstens 310 W (wenn 305 W am 10.12. sauber). Schwelle 3×12 eher 250–260 W statt 260–271 W. Kalender noch nicht geändert (API-Key fehlte).
 
 ## Kraft
 

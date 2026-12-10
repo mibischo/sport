@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 07.12.2026
+Stand: 10.12.2026
 
 ## Kennzahlen
 
@@ -32,8 +32,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. 07.12. (nach Infekt): +120 kg 3×5, „schwer genug“, v. a. außen im Oberschenkel gespürt | 11.12.: +120 kg 4×5, dann +125 |
-| RDL | 65 kg 3×6 (07.12.) | 70 kg 3×5 |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. 07.12. (nach Infekt): +120 kg 3×5, „schwer genug“, v. a. außen im Oberschenkel gespürt | 10.12. leichte Einheit +100 kg 3×5 (Ruhepuls 56, schlechte Nacht). Nächste schwere Einheit: +120 kg 4×5 |
+| RDL | 70 kg 3×5, „noch immer nicht schwer“, Rücken völlig beschwerdefrei (10.12.) | 75 kg 3×5 |
 | Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6, gut anstrengend, v. a. 3. Satz (01.12.) | 2×20 kg halten |
 | Leg Curl | 25 kg 3×12 (01.12., 07.12.) | 30 kg 3×10 |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
@@ -46,10 +46,12 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **Wiedereinstieg:** 06.12. 45 min locker (Ruhepuls 51, HRV 51, Erkältung weg), 07.12. Kraft moderat, 08.12. Z2, 07.12. Z2 60, 08.12. Kraft moderat (+120 3×5), 10.12. VO2 3×13 @305 (statt Schwelle), 11.12. Kraft normal.
 - **Notizen zur Einheit** schreibt der Nutzer teils als Kommentar zur Aktivität statt in die Beschreibung: `/activity/<id>/messages` mitlesen.
 
-- **Rücken:** Am 27.10. bei der Kniebeuge zu tief, am 31.10. verschlimmert (60 kg + Satz mehr). Abklingend, seit ca. 15.11. morgens ruhig. RDL seit 17.11. wieder schmerzfrei. Warnzeichen: Ziehen in den Bauch, Schmerz in Ruhe, einseitig stechend.
+- **Rücken:** seit Anfang Dezember beschwerdefrei, RDL 70 kg problemlos (10.12.). Vorgeschichte: Am 27.10. bei der Kniebeuge zu tief, am 31.10. verschlimmert (60 kg + Satz mehr). Abklingend, seit ca. 15.11. morgens ruhig. RDL seit 17.11. wieder schmerzfrei. Warnzeichen: Ziehen in den Bauch, Schmerz in Ruhe, einseitig stechend.
 - **Krankheit:** 10.–22.10. (13 Tage ohne Training).
 - **Schlaf:** schwankt; zweite Nachthälfte schlechter. Zwei Kinder im Bett, Wecker 4:45 unter der Woche, 19 °C mit gekipptem Fenster.
 - **Ausschlag** unter dem Uhrgehäuse am linken Handgelenk, rechts kein Problem → Uhr rechts tragen.
+
+- **07.–10.12.:** Ruhepuls 53→54→55→56, HRV 34–46, Sohn schläft unruhig. Mittwoch-VO2 abgesagt, 10.12. Kraft leicht. VO2 3×13 @305 auf Mo 14.12., Entscheidung So nach Ruhepuls/HRV.
 
 ## Offene Punkte
 

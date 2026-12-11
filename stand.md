@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 10.12.2026
+Stand: 11.12.2026
 
 ## Kennzahlen
 
@@ -52,6 +52,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **Ausschlag** unter dem Uhrgehäuse am linken Handgelenk, rechts kein Problem → Uhr rechts tragen.
 
 - **07.–10.12.:** Ruhepuls 53→54→55→56, HRV 34–46, Sohn schläft unruhig. Mittwoch-VO2 abgesagt, 10.12. Kraft leicht. VO2 3×13 @305 auf Mo 14.12., Entscheidung So nach Ruhepuls/HRV.
+- **11.12.:** Feuerwehreinsatz bis 23:30, 6,0 h Schlaf (Score 72), Ruhepuls 55, HRV 35. Pause. Wochenende Z2 Sa 75 min (bei Ruhepuls ≥ 56 nur 45 min Recovery), So 1:30–2 h statt 3:30.
 
 ## Offene Punkte
 

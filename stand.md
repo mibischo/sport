@@ -11,7 +11,7 @@ Stand: 13.12.2026
 | FTP (intervals.icu) | 271 W | 30-min-Test indoor, 05.09.2026 (vor der Krankheit) |
 | CP geschätzt | 263–267 W | 2-Parameter-Modell aus 3/5/20 min, Saison 2026 |
 | W′ | 24,3 kJ in intervals.icu hinterlegt; passt zu CP 271 | CP-Subtraction-Plot, 16.11. |
-| Gewicht | unbekannt, vermutlich über 76,5 kg | letzte echte Messung 76,5 kg am 05.09.; der Wert vom 29.11. war nur die Voreinstellung beim Uhr-Setup |
+| Gewicht | 78,5 kg (13.12., neue Waage, morgens nackt nach dem WC) | September 76,5 kg; Ziel 2027 74 kg. Wochenschnitt zählt |
 | CTL / ATL | 38,1 / 40,3 | 26.11. |
 | Ruhepuls | ~52 (28 Tage) | Garmin über intervals.icu |
 | HRV | 49 ms (30.11., erster Wert) | Venu 3S seit 29.11., Basis braucht ca. 3 Wochen |

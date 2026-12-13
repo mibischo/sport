@@ -54,7 +54,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **07.–10.12.:** Ruhepuls 53→54→55→56, HRV 34–46, Sohn schläft unruhig. Mittwoch-VO2 abgesagt, 10.12. Kraft leicht. VO2 3×13 @305 auf Mo 14.12., Entscheidung So nach Ruhepuls/HRV.
 - **11.12.:** Feuerwehreinsatz bis 23:30, 6,0 h Schlaf (Score 72), Ruhepuls 55, HRV 35. Pause. Wochenende Z2 Sa 75 min (bei Ruhepuls ≥ 56 nur 45 min Recovery), So 1:30–2 h statt 3:30.
 - **12.12.:** Schlecht geschlafen (7,6 h, Score 79, Kinder ab 5:30 wach), Ruhepuls 57, HRV 39, Nase läuft. 7-Tage-Ruhepuls 54,4 vs. 52,9 (+1,5 → keine Key). Sa Pause, So Recovery 45 min optional, Mo Z2 60 oder Pause. VO2 verschoben, neu planen sobald Ruhepuls wieder ≤ 53.
-- **13.12.:** Ruhepuls 51 (12.12. von Garmin nachträglich auf 51 korrigiert), HRV 44, 9,2 h Schlaf (Score 95). 7-Tage 53,6 vs. 52,9 (+0,7, grün). So Z2 60–75 min, Mo VO2 3×13 @305 W wieder eingetragen (claude-adhoc-2026-12-14), bedingt: Ruhepuls ≤ 54, Nase frei, nichts unterhalb des Halses.
+- **13.12.:** Ruhepuls 51 (12.12. von Garmin nachträglich auf 51 korrigiert), HRV 44, 9,2 h Schlaf (Score 95). 7-Tage 53,6 vs. 52,9 (+0,7, grün). So Z2 60–75 min, Mo VO2 3×13 @305 W wieder eingetragen (claude-adhoc-2026-12-14), bedingt: Ruhepuls ≤ 54, Nase frei, nichts unterhalb des Halses. Morgens Nase etwas zu, nachts Schleimhusten. Statt Rad: Wandern/Schlittenfahren 58 min, 4,7 km, 180 hm, HF 102 (max 135). Fallback: Mo Z2, VO2 Do 17.12. statt Schwelle.
 
 ## Offene Punkte
 

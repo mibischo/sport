@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 13.12.2026
+Stand: 14.12.2026
 
 ## Kennzahlen
 
@@ -55,6 +55,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **11.12.:** Feuerwehreinsatz bis 23:30, 6,0 h Schlaf (Score 72), Ruhepuls 55, HRV 35. Pause. Wochenende Z2 Sa 75 min (bei Ruhepuls ≥ 56 nur 45 min Recovery), So 1:30–2 h statt 3:30.
 - **12.12.:** Schlecht geschlafen (7,6 h, Score 79, Kinder ab 5:30 wach), Ruhepuls 57, HRV 39, Nase läuft. 7-Tage-Ruhepuls 54,4 vs. 52,9 (+1,5 → keine Key). Sa Pause, So Recovery 45 min optional, Mo Z2 60 oder Pause. VO2 verschoben, neu planen sobald Ruhepuls wieder ≤ 53.
 - **13.12.:** Ruhepuls 51 (12.12. von Garmin nachträglich auf 51 korrigiert), HRV 44, 9,2 h Schlaf (Score 95). 7-Tage 53,6 vs. 52,9 (+0,7, grün). So Z2 60–75 min, Mo VO2 3×13 @305 W wieder eingetragen (claude-adhoc-2026-12-14), bedingt: Ruhepuls ≤ 54, Nase frei, nichts unterhalb des Halses. Morgens Nase etwas zu, nachts Schleimhusten. Statt Rad: Wandern/Schlittenfahren 58 min, 4,7 km, 180 hm, HF 102 (max 135). Fallback: Mo Z2, VO2 Do 17.12. statt Schwelle.
+- **14.12.:** Ruhepuls 53, HRV 46, Nase frei bis auf Morgenschneuzen. Einfahren 3 min @202 W: HF 156–158 (normal ~151). **VO2 @305: Satz 1 13/13** (Plateau 299 W, Kadenz 97, HF bis 183), **Satz 2 nach 3 Wdh. abgebrochen**, danach 30 min Z2 150 W bei HF 157→150 (erhöht). 7 min ≥ 175 bpm. Kommentar: „Motivation für indoor am Tiefpunkt“. Änderungen: Do 17.12. VO2 2×13 @305 statt Schwelle, So 20.12. draußen 2–3 h locker statt 3 h Rolle.
 
 ## Offene Punkte
 

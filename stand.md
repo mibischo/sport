@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 14.12.2026
+Stand: 15.12.2026
 
 ## Kennzahlen
 
@@ -32,10 +32,10 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. 07.12. (nach Infekt): +120 kg 3×5, „schwer genug“, v. a. außen im Oberschenkel gespürt | 10.12. leichte Einheit +100 kg 3×5 (Ruhepuls 56, schlechte Nacht). Nächste schwere Einheit: +120 kg 4×5 |
-| RDL | 70 kg 3×5, „noch immer nicht schwer“, Rücken völlig beschwerdefrei (10.12.) | 75 kg 3×5 |
-| Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6, gut anstrengend, v. a. 3. Satz (01.12.) | 2×20 kg halten |
-| Leg Curl | 25 kg 3×12 (01.12., 07.12.) | 30 kg 3×10 |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. **15.12.: +120 kg 4×5 komplett**, RPE 5 (Aufwärmen 0×10, 40×5, 80×3) | +125 kg 4×5 oder +120 mit 5×5? → +125 4×5 |
+| RDL | **75 kg 3×5** (15.12.): „nicht schwer, aber nicht mehr ganz leicht“. Rücken kein Thema mehr | 75 kg halten oder 80 kg 3×5 |
+| Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6 (15.12.), „geht mehr“ | **2×22 kg 3×6** |
+| Leg Curl | **30 kg 3×10** (15.12.) | 30 kg 3×12 |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 
@@ -56,6 +56,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **12.12.:** Schlecht geschlafen (7,6 h, Score 79, Kinder ab 5:30 wach), Ruhepuls 57, HRV 39, Nase läuft. 7-Tage-Ruhepuls 54,4 vs. 52,9 (+1,5 → keine Key). Sa Pause, So Recovery 45 min optional, Mo Z2 60 oder Pause. VO2 verschoben, neu planen sobald Ruhepuls wieder ≤ 53.
 - **13.12.:** Ruhepuls 51 (12.12. von Garmin nachträglich auf 51 korrigiert), HRV 44, 9,2 h Schlaf (Score 95). 7-Tage 53,6 vs. 52,9 (+0,7, grün). So Z2 60–75 min, Mo VO2 3×13 @305 W wieder eingetragen (claude-adhoc-2026-12-14), bedingt: Ruhepuls ≤ 54, Nase frei, nichts unterhalb des Halses. Morgens Nase etwas zu, nachts Schleimhusten. Statt Rad: Wandern/Schlittenfahren 58 min, 4,7 km, 180 hm, HF 102 (max 135). Fallback: Mo Z2, VO2 Do 17.12. statt Schwelle.
 - **14.12.:** Ruhepuls 53, HRV 46, Nase frei bis auf Morgenschneuzen. Einfahren 3 min @202 W: HF 156–158 (normal ~151). **VO2 @305: Satz 1 13/13** (Plateau 299 W, Kadenz 97, HF bis 183), **Satz 2 nach 3 Wdh. abgebrochen**, danach 30 min Z2 150 W bei HF 157→150 (erhöht). 7 min ≥ 175 bpm. Kommentar: „Motivation für indoor am Tiefpunkt“. Änderungen: Do 17.12. VO2 2×13 @305 statt Schwelle, So 20.12. draußen 2–3 h locker statt 3 h Rolle.
+- **15.12.:** Ruhepuls 57, HRV 39, 7,7 h Schlaf (Score 86). Morgens leichte Kopfschmerzen/Verspannung, vermutlich zu wenig getrunken. Kraft komplett, RPE 5 (Gefühl 3). Kraft motiviert ihn, Rolle derzeit nicht.
 
 ## Offene Punkte
 

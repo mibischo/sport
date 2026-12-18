@@ -23,7 +23,8 @@ Stand: 18.12.2026
 - **VO2 30/15:** 23.11. 3×13 @312 → 30/39 (13/11/6), schlechte Nacht. 30.11. 3×13 @310 → 29/39 (13/9/7) trotz guter Erholung (Ruhepuls 50, 10 h Schlaf), RPE 8, Gefühl schlecht; knapp 16 min ≥ 175 bpm. **07.12.: 3×13 @305 W**, Ziel alle 39 Wdh. Danach in 5-W-Schritten.
 - **Sweetspot:** 26.11. 3×15 bei 246 W komplett, HF 169/174/174, Kadenz im 3. Intervall auf 92 gefallen (Muskelkater vom 5RM-Test). Ab 03.12. Schwelle 3×12.
 - **Z2:** 22.11. 90 min 166 W, HF 142, Entkopplung −1,3 %. Längste Fahrt der Saison 3:59 h (04.10., Nassfeld).
-- **Test 29.12.:** 2×20 Free Ride als Workout im Kalender. Nach 2× krank und Rückenpause Erwartung 262–273 W im besseren Intervall (Sept.: 281 W), FTP ca. 250–264 W. Start mit 260–265 W, nach 10 min steigern. Verschieben, wenn bis dahin wieder krank oder Ruhepuls-Ampel an.
+- **Test 29.12.:** Coggan-Original (5 min all-out, 10 min locker, 20 min all-out), ca. 65 min. 5 min Start 310–315 W, ab Min. 3 steigern; 20 min Start 250–255 W, ab Min. 10 steigern. FTP = 20-min × 0,95. Der 5-min-Wert ersetzt den Jänner-Test. Verschieben auf 05.01. bei Krankheit/Ampel.
+- **VO2-Block ab 04.01.:** 30/15 3×10 @300 → 3×12 → 3×13 @300 → @305 (KW05–06) → @310 (KW07). Nur steigern bei sauberer Einheit, RPE ≤ 8; geht 3×10 nicht → 290 W. 5×4 min ab 18.01. bei 88–91 % des neuen 5-min-Werts (ca. 280–290 W). Schwelle 94–96 % der neuen FTP. Start nur bei normalem Einfahrpuls (~151 bei 202 W). Retest 5 min Woche ab 22.02., Ziel 334 W.
 - **KW 51 (im Kalender):** 30/15 3×13 @310 W (14.12.) – nur wenn am 10.12. alle 39 bei 305 W sauber waren, sonst in MyWhoosh auf 305 W stellen. Schwelle 3×12 @255 W (17.12.).
 
 ## Kraft

@@ -32,7 +32,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 15.12.: +120 4×5 RPE 5. **18.12.: +125 kg 4×5 komplett, „genau gepasst“**, RPE 5 | 21.12. (vor Test) +125 4×5 halten; danach +130 4×5 |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 15.12.: +120 4×5 RPE 5. **18.12.: +125 kg 4×5 komplett, „genau gepasst“**, RPE 5 | +125 4×5 halten (Wunsch Nutzer), steigern erst wenn es sich leicht anfühlt |
 | RDL | **80 kg 3×5** (18.12.): „nicht schwer“. Rücken kein Thema | 21.12. 80 halten; danach 85 kg 3×5 |
 | Einbeinige Kniebeuge (Bulgarian) | **2×22 kg 3×6** (18.12.) | 2×22 halten, dann 2×24 |
 | Leg Curl | 30 kg 3×10 (15.12.) | **gestrichen ab 18.12.** (Rückseite über RDL abgedeckt) |

@@ -48,11 +48,11 @@ def locker(mins=60):
 
 
 def vo2(reps, dauer, pct, mins=75, watt=None):
-    if watt:   # Zielwatt aus dem 5-Min-Test vom 12.09.2026 (334 W)
+    if watt:   # Zielwatt aus dem 5-min-Wert des Tests vom 29.12.2026
         return S("VO2max %dx%d min" % (reps, dauer), mins, 0.88,
                  "Einfahren 20 min. %dx%d min bei %d-%d W, Pause 1:1 locker rollend. "
-                 "Ausfahren 10 min. Kadenz 95-105. Die Zielwatt stammen aus dem 5-Min-Test "
-                 "vom 12.09. (334 W)." % (reps, dauer, watt[0], watt[1]), key=True)
+                 "Ausfahren 10 min. Kadenz 95-105. Zielwatt = 88-91 %% des 5-min-Werts "
+                 "aus dem Test vom 29.12." % (reps, dauer, watt[0], watt[1]), key=True)
     return S("VO2max %dx%d min" % (reps, dauer), mins, 0.88,
              "Einfahren 20 min. %dx%d min bei %s %% FTP (%d-%d W), Pause 1:1 locker rollend. "
              "Ausfahren 10 min. Zielwatt nach dem 5-Min-Test anpassen." %
@@ -60,7 +60,7 @@ def vo2(reps, dauer, pct, mins=75, watt=None):
               int(FTP * float(pct.split("-")[-1]) / 100)), key=True)
 
 
-LANG_W = (295, 305)   # 4- bis 5-Minuten-Intervalle
+LANG_W = (280, 290)   # 4-min-Intervalle: 88-91 % des 5-min-Werts vom 29.12.
 
 
 def r3015(saetze, wdh, watt, mins=75):
@@ -131,7 +131,7 @@ def rolle_datei(s):
         return "z2_%dmin" % s["min"]
     if n == "Recovery":
         return "locker_%dmin" % s["min"]
-    return {"Openers": "openers", "TEST 2x20 min all-out": "test_2x20",
+    return {"Openers": "openers", "TEST Coggan 5+20 min": "test_coggan",
             "5-Minuten-Retest": "5min_maximaltest"}.get(n)
 
 
@@ -278,47 +278,46 @@ add(2026, 53, "mess", [
     S("Openers", 50, 0.68,
       "Am Vortag des Tests. 30 min locker, dann 3x1 min bei 110 % FTP (300 W) mit je 3 min "
       "Pause, ausfahren. Macht die Beine wach, ohne zu ermueden.", key=False),
-    S("TEST 2x20 min all-out", 90, 0.90,
-      "Der zweite echte Test des Winters. Einfahren 20 min inkl. 2x1 min Steigerung. "
-      "Dann 2x20 min ALLES, 10 min lockere Pause dazwischen. Gleichmaessig anfangen - "
-      "das erste Intervall soll nicht schneller sein als das zweite. Indoor, MyWhoosh, "
-      "gleiches Setup wie der 5-Min-Test. "
-      "ZWECK: Der 20-Minuten-Punkt deiner Powerkurve stammt bisher als Nebenprodukt aus "
-      "dem 30-Min-Test. Hier bekommst du einen echten Maximalwert und eine unabhaengige "
-      "FTP-Bestaetigung - mit diesem Wert laeuft der ganze VO2-Block im Januar und Februar. "
-      "AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung nach "
-      "zwei Infekten und Rueckenpause: 262-273 W im besseren Intervall, FTP ca. 250-264 W "
-      "(Sept.: 281 W / 271 W). Start mit 260-265 W, erst nach 10 min steigern; das zweite "
-      "Intervall mit dem Schnitt des ersten beginnen. Letzte Beinkraft spaetestens 26.12. "
-      "Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an.", key=True),
+    S("TEST Coggan 5+20 min", 65, 0.88,
+      "FTP-Test nach Coggan, indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. "
+      "Einfahren mit 2x1 min Steigerung, dann 5 min ALL-OUT, 10 min locker, 20 min ALL-OUT, "
+      "ausfahren. Rund 65 min. "
+      "5 MIN: mit 310-315 W beginnen, ab Minute 3 steigern. "
+      "20 MIN: mit 250-255 W beginnen, ab Minute 10 steigern. "
+      "AUSWERTUNG: FTP = 20-min-Schnitt x 0,95. Der 5-min-Wert ersetzt den 5-Min-Test im Jaenner "
+      "und ist die Basis fuer die 5x4 min. Die FTP liegt nach zwei Infekten vermutlich unter 271 W - "
+      "das ist normal und gibt passende Zonen. "
+      "Letzte Beinkraft spaetestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an.", key=True),
     lang(2, 30), z2(75), locker(60), KRAFT(45, K_MAX)],
     "Testwoche zwischen den Jahren (28.12.-03.01.). Bewusst hier: nach der Weihnachtswoche "
     "bist du frisch (TSB projiziert +8 bis +12), aber noch nicht abgestumpft. Am Blockende "
     "waere der TSB bei -20 gewesen - dort misst man Muedigkeit, nicht Form.")
 
 # ---------- Phase 3: VO2-Block ----------
-VO = [(1, r3015(3, 13, 332), schwelle(3, 12), lang(2, 30),
-       "VO2-Block. Die 30/15 bleiben das Hauptformat, Startwert 332 W; nach dem Test am 29.12. "
-       "anpassen. Zielwatt nur anheben, wenn in der Woche davor alle Wiederholungen sauber waren."),
-      (2, r3015(3, 13, 332), schwelle(3, 12), lang(2, 30),
-       "Gleiche Einheit wie in KW01. Wenn der letzte Satz nicht mehr auf Zielwatt geht, war die Vorgabe zu hoch."),
-      (3, r3015(3, 13, 332), vo2(5, 4, "", watt=LANG_W), lang(2, 45),
-       "Beide Keys jetzt VO2 — die haerteste Woche des Blocks. Eine Einheit 30/15, eine mit "
-       "langen Intervallen: die liegen naeher am 5-Min-Test und zeigen den Fortschritt direkter."),
-      (5, r3015(3, 13, 332), schwelle(3, 15), lang(2, 45),
-       "Nach der Entlastung wieder 30/15, die Schwelle waechst auf 3x15 min."),
-      (6, r3015(3, 13, 332), vo2(5, 4, "", watt=LANG_W), lang(2, 45),
+VO = [(1, r3015(3, 10, 300), schwelle(3, 12), lang(2, 30),
+       "VO2-Block. Start nur, wenn der Puls beim Einfahren wieder normal ist (etwa 151 bei 202 W), "
+       "sonst eine Woche laenger Sweetspot und Z2. 30/15 bewusst leicht: 3x10 bei 300 W. "
+       "Steigern nur, wenn alle Wiederholungen sauber waren und RPE hoechstens 8 war; geht 3x10 nicht, "
+       "auf 290 W runter. Schwelle bei 94-96 % der neuen FTP vom 29.12."),
+      (2, r3015(3, 12, 300), schwelle(3, 12), lang(2, 30),
+       "30/15 auf 3x11-12 verlaengern, Leistung gleich. Nur steigern, wenn KW01 sauber war."),
+      (3, r3015(3, 13, 300), vo2(5, 4, "", watt=LANG_W), lang(2, 45),
+       "Beide Keys jetzt VO2 - die haerteste Woche des Blocks. 30/15 jetzt 3x13 bei 300 W, dazu "
+       "ab 18.1. 5x4 min bei 88-91 % des neuen 5-min-Werts (voraussichtlich 280-290 W)."),
+      (5, r3015(3, 13, 305), schwelle(3, 15), lang(2, 45),
+       "Nach der Entlastung 30/15 bei 305 W - nur wenn 3x13 bei 300 W sauber war. Schwelle 3x15."),
+      (6, r3015(3, 13, 305), vo2(5, 4, "", watt=LANG_W), lang(2, 45),
        "Februar. Letztes Jahr null Trainingstage in diesem Monat. Mindestziel: 16."),
-      (7, r3015(3, 13, 332), schwelle(3, 15), lang(3, 0),
-       "Hoechste Belastung des Winters. Danach kommt nichts Haerteres mehr bis April.")]
+      (7, r3015(3, 13, 310), schwelle(3, 15), lang(3, 0),
+       "Hoechste Belastung des Winters. 310 W nur nach zwei sauberen Einheiten bei 305 W.")]
 for w, k1, k2, lg, fok in VO:
     add(2027, w, "vo2", [k1, k2, lg, locker(50), KRAFT(55, K_MAX), KRAFT(55, K_MAX)], fok)
 add(2027, 4, "rec", [vo2(2, 4, "105"), z2(90), z2(75), locker(60), KRAFT(45, K_ERH)],
     "Entlastung. Kein harter Reiz — die Anpassung passiert genau jetzt.")
 add(2027, 8, "rec",
     [S("5-Minuten-Retest", 60, 0.82,
-       "Gleiches Setup, gleiche Tageszeit, Openers am Vortag. Ziel: +15-25 W gegenueber dem Test "
-       "vom 12.09. (334 W).",
+       "Gleiches Setup, gleiche Tageszeit, Openers am Vortag. Ziel: wieder die 334 W "
+       "vom 12.09.",
        key=True),
      z2(90), z2(75), locker(60), KRAFT(45, K_ERH)],
     "Entlastung plus Retest. Misst, was der VO2-Block gebracht hat.")

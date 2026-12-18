@@ -14,8 +14,12 @@ geschrieben, alle anderen erzeugt `werkzeug/make_workouts.py` — dort ändern, 
 | VO2max 30/15 3x13 (KW49) | `vo2max_30-15_3x13_317w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 317 W | 78 |
 | VO2max 30/15 3x13 (KW50) | `vo2max_30-15_3x13_305w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 305 W | 74 |
 | VO2max 30/15 3x13 (KW51) | `vo2max_30-15_3x13_310w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 310 W | 76 |
-| VO2max 30/15 3x13 (KW01–07) | `vo2max_30-15_3x13_332w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 332 W | 84 |
-| VO2max 5x4 min (KW03, 06) | `vo2max_5x4.zwo` | 66 min | 5 × 4 min bei 300 W | 80 |
+| VO2max 30/15 3x10 (KW01) | `vo2max_30-15_3x10_300w.zwo` | 58:30 min | 3 × 10 × 30/15 bei 300 W | 62 |
+| VO2max 30/15 3x12 (KW02) | `vo2max_30-15_3x12_300w.zwo` | 63 min | 3 × 12 × 30/15 bei 300 W | 69 |
+| VO2max 30/15 3x13 (KW03) | `vo2max_30-15_3x13_300w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 300 W | 72 |
+| VO2max 30/15 3x13 (KW05–06) | `vo2max_30-15_3x13_305w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 305 W | 74 |
+| VO2max 30/15 3x13 (KW07) | `vo2max_30-15_3x13_310w.zwo` | 65:15 min | 3 × 13 × 30/15 bei 310 W | 76 |
+| VO2max 5x4 min (KW03, 06) | `vo2max_5x4.zwo` | 66 min | 5 × 4 min bei 285 W | 73 |
 | VO2max 2x4 min (KW04) | `vo2max_2x4.zwo` | 42 min | 2 × 4 min bei 285 W | 41 |
 | Sweetspot 2x12 min | `sweetspot_2x12.zwo` | 54 min | 2 × 12 min bei 247 W | 56 |
 | Sweetspot 2x15 min | `sweetspot_2x15.zwo` | 60 min | 2 × 15 min bei 247 W | 65 |
@@ -38,7 +42,7 @@ geschrieben, alle anderen erzeugt `werkzeug/make_workouts.py` — dort ändern, 
 | Long Endurance 3:15 | `lang_3h15.zwo` | 195 min | 171 W, alle 20 min 5 min bei 179 W | 129 |
 | Long Endurance 3:30 | `lang_3h30.zwo` | 210 min | 171 W, alle 20 min 5 min bei 179 W | 139 |
 | Openers | `openers.zwo` | 50 min | 3 × 1 min bei 298 W | 34 |
-| TEST 2x20 min all-out | `test_2x20.zwo` | 90 min | 2 × 20 min maximal, Free Ride | – |
+| TEST Coggan 5+20 min | `test_coggan.zwo` | 65 min | 5 min + 20 min maximal, Free Ride | – |
 | 5-Minuten-Retest (KW08) | `5min_maximaltest.zwo` * | 53 min | 5 min maximal, Free Ride | – |
 | Test der Rolle am 09.10.2026 | `rolle_erg-test_30-15.zwo` * | 50 min | 2 × 6 × 30/15 bei 250 W | 33 |
 

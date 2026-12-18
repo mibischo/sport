@@ -10,7 +10,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Wochen | Einheiten | Radstunden | Kraftstunden | TSS |
 |---|---|---|---|---|
-| 40 | 213 | 287 h | 46 h | 16491 |
+| 40 | 213 | 287 h | 46 h | 16453 |
 
 ## KW 37/2026 · 7.9.–13.9.
 
@@ -360,12 +360,12 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 53/2026 · 28.12.–3.1.
 
-*Übergang & Messbasis* — Rad 7:05 h · Kraft 0:45 h · **385 TSS**
+*Übergang & Messbasis* — Rad 6:40 h · Kraft 0:45 h · **347 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
 | Openers | 0:50 | 39 |  |
-| TEST 2x20 min all-out | 1:30 | 122 | **KEY** |
+| TEST Coggan 5+20 min | 1:05 | 84 | **KEY** |
 | Long Endurance 2:30 | 2:30 | 122 |  |
 | Z2 Grundlage | 1:15 | 58 |  |
 | Recovery | 1:00 | 30 |  |
@@ -375,7 +375,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**TEST 2x20 min all-out** — Der zweite echte Test des Winters. Einfahren 20 min inkl. 2x1 min Steigerung. Dann 2x20 min ALLES, 10 min lockere Pause dazwischen. Gleichmäßig anfangen - das erste Intervall soll nicht schneller sein als das zweite. Indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. ZWECK: Der 20-Minuten-Punkt deiner Powerkurve stammt bisher als Nebenprodukt aus dem 30-Min-Test. Hier bekommst du einen echten Maximalwert und eine unabhängige FTP-Bestätigung - mit diesem Wert läuft der ganze VO2-Block im Januar und Februar. AUSWERTUNG: FTP = Schnitt des besseren Intervalls x 0,95 bis 0,97. Erwartung nach zwei Infekten und Rückenpause: 262-273 W im besseren Intervall, FTP ca. 250-264 W (Sept.: 281 W / 271 W). Start mit 260-265 W, erst nach 10 min steigern; das zweite Intervall mit dem Schnitt des ersten beginnen. Letzte Beinkraft spätestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an. Workout-Datei: workouts/test_2x20.zwo
+**TEST Coggan 5+20 min** — FTP-Test nach Coggan, indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. Einfahren mit 2x1 min Steigerung, dann 5 min ALL-OUT, 10 min locker, 20 min ALL-OUT, ausfahren. Rund 65 min. 5 MIN: mit 310-315 W beginnen, ab Minute 3 steigern. 20 MIN: mit 250-255 W beginnen, ab Minute 10 steigern. AUSWERTUNG: FTP = 20-min-Schnitt x 0,95. Der 5-min-Wert ersetzt den 5-Min-Test im Jänner und ist die Basis für die 5x4 min. Die FTP liegt nach zwei Infekten vermutlich unter 271 W - das ist normal und gibt passende Zonen. Letzte Beinkraft spätestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an. Workout-Datei: workouts/test_coggan.zwo
 
 </details>
 
@@ -385,18 +385,18 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
-| VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
+| VO2max 30/15 3x10 | 1:15 | 97 | **KEY** |
 | Schwelle 3x12 min | 1:11 | 90 | **KEY** |
 | Long Endurance 2:30 | 2:30 | 122 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
 | Krafttraining | 0:55 | 28 |  |
 
-> VO2-Block. Die 30/15 bleiben das Hauptformat, Startwert 332 W; nach dem Test am 29.12. anpassen. Zielwatt nur anheben, wenn in der Woche davor alle Wiederholungen sauber waren.
+> VO2-Block. Start nur, wenn der Puls beim Einfahren wieder normal ist (etwa 151 bei 202 W), sonst eine Woche länger Sweetspot und Z2. 30/15 bewusst leicht: 3x10 bei 300 W. Steigern nur, wenn alle Wiederholungen sauber waren und RPE höchstens 8 war; geht 3x10 nicht, auf 290 W runter. Schwelle bei 94-96 % der neuen FTP vom 29.12.
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x10** — Einfahren 20 min. 3 Sätze mit je 10 Wiederholungen: 30 s bei 300 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x10_300w.zwo
 
 **Schwelle 3x12 min** — Einfahren 20 min. 3x12 min bei 96-100 % FTP (260-271 W), 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x12.zwo
 
@@ -408,18 +408,18 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
-| VO2max 30/15 3x13 | 1:15 | 97 | **KEY** |
+| VO2max 30/15 3x12 | 1:15 | 97 | **KEY** |
 | Schwelle 3x12 min | 1:11 | 90 | **KEY** |
 | Long Endurance 2:30 | 2:30 | 122 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
 | Krafttraining | 0:55 | 28 |  |
 
-> Gleiche Einheit wie in KW01. Wenn der letzte Satz nicht mehr auf Zielwatt geht, war die Vorgabe zu hoch.
+> 30/15 auf 3x11-12 verlängern, Leistung gleich. Nur steigern, wenn KW01 sauber war.
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x12** — Einfahren 20 min. 3 Sätze mit je 12 Wiederholungen: 30 s bei 300 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x12_300w.zwo
 
 **Schwelle 3x12 min** — Einfahren 20 min. 3x12 min bei 96-100 % FTP (260-271 W), 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x12.zwo
 
@@ -438,13 +438,13 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Krafttraining | 0:55 | 28 |  |
 | Krafttraining | 0:55 | 28 |  |
 
-> Beide Keys jetzt VO2 — die härteste Woche des Blocks. Eine Einheit 30/15, eine mit langen Intervallen: die liegen näher am 5-Min-Test und zeigen den Fortschritt direkter.
+> Beide Keys jetzt VO2 - die härteste Woche des Blocks. 30/15 jetzt 3x13 bei 300 W, dazu ab 18.1. 5x4 min bei 88-91 % des neuen 5-min-Werts (voraussichtlich 280-290 W).
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 300 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_300w.zwo
 
-**VO2max 5x4 min** — Einfahren 20 min. 5x4 min bei 295-305 W, Pause 1:1 locker rollend. Ausfahren 10 min. Kadenz 95-105. Die Zielwatt stammen aus dem 5-Min-Test vom 12.09. (334 W). Workout-Datei: workouts/vo2max_5x4.zwo
+**VO2max 5x4 min** — Einfahren 20 min. 5x4 min bei 280-290 W, Pause 1:1 locker rollend. Ausfahren 10 min. Kadenz 95-105. Zielwatt = 88-91 % des 5-min-Werts aus dem Test vom 29.12. Workout-Datei: workouts/vo2max_5x4.zwo
 
 </details>
 
@@ -481,11 +481,11 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Krafttraining | 0:55 | 28 |  |
 | Krafttraining | 0:55 | 28 |  |
 
-> Nach der Entlastung wieder 30/15, die Schwelle wächst auf 3x15 min.
+> Nach der Entlastung 30/15 bei 305 W - nur wenn 3x13 bei 300 W sauber war. Schwelle 3x15.
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 305 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_305w.zwo
 
 **Schwelle 3x15 min** — Einfahren 20 min. 3x15 min bei 96-100 % FTP (260-271 W), 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x15.zwo
 
@@ -508,9 +508,9 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 305 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_305w.zwo
 
-**VO2max 5x4 min** — Einfahren 20 min. 5x4 min bei 295-305 W, Pause 1:1 locker rollend. Ausfahren 10 min. Kadenz 95-105. Die Zielwatt stammen aus dem 5-Min-Test vom 12.09. (334 W). Workout-Datei: workouts/vo2max_5x4.zwo
+**VO2max 5x4 min** — Einfahren 20 min. 5x4 min bei 280-290 W, Pause 1:1 locker rollend. Ausfahren 10 min. Kadenz 95-105. Zielwatt = 88-91 % des 5-min-Werts aus dem Test vom 29.12. Workout-Datei: workouts/vo2max_5x4.zwo
 
 </details>
 
@@ -527,11 +527,11 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Krafttraining | 0:55 | 28 |  |
 | Krafttraining | 0:55 | 28 |  |
 
-> Höchste Belastung des Winters. Danach kommt nichts Härteres mehr bis April.
+> Höchste Belastung des Winters. 310 W nur nach zwei sauberen Einheiten bei 305 W.
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 332 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_332w.zwo
+**VO2max 30/15 3x13** — Einfahren 20 min. 3 Sätze mit je 13 Wiederholungen: 30 s bei 310 W, dann 15 s bei 165 W weitertreten. 3 min Pause zwischen den Sätzen. Ausfahren 10 min. Im ERG-Modus, Kadenz 95-105; die Rolle braucht 2-3 s bis zur Vorgabe, der Schnitt der 30 s liegt deshalb rund 9 W darunter. Der Satz ist zu Ende, wenn die Kadenz unter 85 fällt und du sie nicht mehr hochbekommst. Steigern nur, wenn alle Wiederholungen sauber waren (RPE 8 oder weniger). Workout-Datei: workouts/vo2max_30-15_3x13_310w.zwo
 
 **Schwelle 3x15 min** — Einfahren 20 min. 3x15 min bei 96-100 % FTP (260-271 W), 5 min Pause. Ausfahren 10 min. Workout-Datei: workouts/schwelle_3x15.zwo
 
@@ -553,7 +553,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**5-Minuten-Retest** — Gleiches Setup, gleiche Tageszeit, Openers am Vortag. Ziel: +15-25 W gegenüber dem Test vom 12.09. (334 W). Workout-Datei: workouts/5min_maximaltest.zwo
+**5-Minuten-Retest** — Gleiches Setup, gleiche Tageszeit, Openers am Vortag. Ziel: wieder die 334 W vom 12.09. Workout-Datei: workouts/5min_maximaltest.zwo
 
 </details>
 

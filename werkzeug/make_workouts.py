@@ -217,39 +217,39 @@ def oeffner():
                      'Pause. Macht die Beine wach, ohne zu ermüden. Im ERG-Modus.' % w(1.10))}
 
 
-def test_2x20():
-    def versuch(nr, start):
-        return frei(1200, [
-            (1, 'TEST %d von 2. %s' % (nr, start)),
-            (300, '5 Minuten. Ruhig bleiben, gleichmäßig.'),
-            (600, 'Halbzeit. Halten oder leicht steigern.'),
-            (900, 'Noch 5 Minuten.'),
-            (1080, 'Noch 2 Minuten. Alles, was da ist.'),
-            (1170, '30 Sekunden!')])
+def test_coggan():
+    """Coggan-Original: 5 min all-out, 10 min locker, 20 min all-out."""
     schritte = [
         rampe('Warmup', 600, 0.45, 0.65, [(10, 'Einfahren. 10 Minuten locker steigern.')]),
         halten(180, 0.65, [(10, 'Gleichmäßig bei %d W.' % w(0.65))]),
         wechsel(2, 60, 90, 1.05, LOCKER),
-        halten(120, LOCKER, [(5, 'Gleich Test 1. Der Abschnitt ist Free Ride: ERG geht von selbst aus.'),
-                             (60, 'Gang wählen, in dem 285 W bei 90 Umdrehungen gehen.'),
+        halten(120, LOCKER, [(5, 'Gleich 5 Minuten all-out. Der Abschnitt ist Free Ride: ERG geht von selbst aus.'),
+                             (60, 'Gang wählen, in dem 310 W bei 95 Umdrehungen gehen.'),
                              (105, '15 Sekunden.')]),
-        versuch(1, 'Start bei 280–285 W, nicht schneller.'),
-        halten(600, 0.45, [(5, '10 Minuten locker. Trinken. Den Schnitt merken.'),
-                           (480, 'Noch 2 Minuten, dann Test 2 als Free Ride.'),
+        frei(300, [(1, '5 MINUTEN ALL-OUT. Start bei 310–315 W.'),
+                   (180, 'Minute 3. Jetzt steigern.'),
+                   (240, 'Letzte Minute. Alles.'),
+                   (285, '15 Sekunden!')]),
+        halten(600, 0.45, [(5, '10 Minuten locker. Trinken. Den 5-min-Schnitt merken.'),
+                           (480, 'Noch 2 Minuten, dann 20 Minuten Free Ride.'),
                            (585, '15 Sekunden.')]),
-        versuch(2, 'Starte wie beim ersten oder 3–5 W darunter.'),
-        halten(600, LOCKER, [(5, 'Geschafft. Beide Schnittwerte notieren.')]),
-        rampe('Cooldown', 600, 0.50, 0.35),
+        frei(1200, [(1, '20 MINUTEN ALL-OUT. Start bei 250–255 W, nicht schneller.'),
+                    (300, '5 Minuten. Ruhig bleiben, gleichmäßig.'),
+                    (600, 'Halbzeit. Ab jetzt steigern, wenn es geht.'),
+                    (900, 'Noch 5 Minuten.'),
+                    (1080, 'Noch 2 Minuten. Alles, was da ist.'),
+                    (1170, '30 Sekunden!')]),
+        halten(300, LOCKER, [(5, 'Geschafft. Beide Schnittwerte notieren.')]),
+        rampe('Cooldown', 300, 0.50, 0.35),
     ]
-    return {'datei': 'test_2x20', 'name': 'Test 2x20 all-out', 'plan': 'TEST 2x20 min all-out',
-            'tags': ['Test'], 'schritte': schritte, 'ziel': '2 × 20 min maximal, Free Ride',
-            'text': ('Zwei Maximalversuche über 20 Minuten mit 10 Minuten lockerer Pause.\n'
+    return {'datei': 'test_coggan', 'name': 'FTP-Test Coggan (5 + 20 min)', 'plan': 'TEST Coggan 5+20 min',
+            'tags': ['Test'], 'schritte': schritte, 'ziel': '5 min + 20 min maximal, Free Ride',
+            'text': ('FTP-Test nach Coggan: 5 Minuten all-out, 10 Minuten locker, 20 Minuten all-out.\n'
                      'Die beiden Testabschnitte sind Free Ride: MyWhoosh schaltet ERG dort selbst aus und\n'
-                     'zeigt keine Vorgabe. Vorher „Gradient Feel“ auf 0 % stellen, dann bleibt der\n'
-                     'Widerstand gleichmäßig.\n\n'
-                     'Gleichmäßig anfangen: Das erste Intervall soll nicht schneller sein als das zweite.\n'
-                     'Erwartung 262–273 W im besseren Intervall (nach 2 Infekten und Rückenpause). Start mit\n'
-                     '260–265 W, erst nach 10 Minuten steigern. FTP = Schnitt des besseren Intervalls × 0,95 bis 0,97.\n'
+                     'zeigt keine Vorgabe. Vorher „Gradient Feel“ auf 0 % stellen.\n\n'
+                     '5 min: mit 310–315 W beginnen, ab Minute 3 steigern.\n'
+                     '20 min: mit 250–255 W beginnen, ab Minute 10 steigern.\n'
+                     'FTP = 20-min-Schnitt × 0,95. Der 5-min-Wert ist die Basis für die VO2-Vorgaben.\n'
                      'Gleiches Setup wie beim 5-Minuten-Test: Tageszeit, Lüfter, Verpflegung.')}
 
 
@@ -262,15 +262,19 @@ def alle():
         r3015(3, 13, 317, 'VO2max 30/15 3x13 (KW49)'),
         r3015(3, 13, 305, 'VO2max 30/15 3x13 (KW50)'),
         r3015(3, 13, 310, 'VO2max 30/15 3x13 (KW51)'),
-        r3015(3, 13, 332, 'VO2max 30/15 3x13 (KW01–07)'),
-        vo2_lang(5, 4, anteil(300), 'VO2max 5x4 min (KW03, 06)'),
+        r3015(3, 10, 300, 'VO2max 30/15 3x10 (KW01)'),
+        r3015(3, 12, 300, 'VO2max 30/15 3x12 (KW02)'),
+        r3015(3, 13, 300, 'VO2max 30/15 3x13 (KW03)'),
+        r3015(3, 13, 305, 'VO2max 30/15 3x13 (KW05–06)'),
+        r3015(3, 13, 310, 'VO2max 30/15 3x13 (KW07)'),
+        vo2_lang(5, 4, anteil(285), 'VO2max 5x4 min (KW03, 06)'),
         vo2_lang(2, 4, 1.05, 'VO2max 2x4 min (KW04)'),
         sweetspot(2, 12), sweetspot(2, 15), sweetspot(2, 20), sweetspot(3, 15), sweetspot(3, 20),
         schwelle(3, 12), schwelle(3, 12, watt=255), schwelle(3, 15), schwelle(2, 20),
         grundlage(60), grundlage(75), grundlage(90),
         locker(45), locker(50), locker(60),
         lang(2, 30), lang(2, 45), lang(3, 0), lang(3, 15), lang(3, 30),
-        oeffner(), test_2x20(),
+        oeffner(), test_coggan(),
     ]
 
 

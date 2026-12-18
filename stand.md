@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 17.12.2026
+Stand: 18.12.2026
 
 ## Kennzahlen
 
@@ -58,7 +58,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **14.12.:** Ruhepuls 53, HRV 46, Nase frei bis auf Morgenschneuzen. Einfahren 3 min @202 W: HF 156–158 (normal ~151). **VO2 @305: Satz 1 13/13** (Plateau 299 W, Kadenz 97, HF bis 183), **Satz 2 nach 3 Wdh. abgebrochen**, danach 30 min Z2 150 W bei HF 157→150 (erhöht). 7 min ≥ 175 bpm. Kommentar: „Motivation für indoor am Tiefpunkt“. Änderungen: Do 17.12. VO2 2×13 @305 statt Schwelle, So 20.12. draußen 2–3 h locker statt 3 h Rolle.
 - **15.12.:** Ruhepuls 57, HRV 39, 7,7 h Schlaf (Score 86). Morgens leichte Kopfschmerzen/Verspannung, vermutlich zu wenig getrunken. Kraft komplett, RPE 5 (Gefühl 3). Kraft motiviert ihn, Rolle derzeit nicht.
 - **16.12.:** Ruhepuls 53, HRV 44, 7,8 h Schlaf (Score 96). Kein Muskelkater nach 4×5. Recovery ausgelassen (Pause).
-- **17.12.:** Ruhepuls 54, HRV 41. Einfahren 3 min @202 W: HF 158–159 (Mo 156–158, normal ~151). VO2 @305: **Satz 1 nach 12 Wdh. beendet** (Plateau ~300 W, Kadenz 100–105, HF 183 bei Wdh. 9, max 184), Rest Z2. HF je Wdh. ca. 3 Schläge über Montag. Fazit: Nachwirkung Infekt, VO2-Versuche bis nach der Entlastungswoche pausieren. Fr 18.12. Kraft +125 4×5, Bulgarian 2×22. KW 52 statt Entlastung normale Grundlagenwoche (Last nach Infekten niedrig, Test 29.12. hat eigenen Taper): Mo SS 2×12, Di Kraft, Mi Z2 90, Fr 25.12. Z2 60, So 27.12. Z2 90, Mo 28.12. Openers.
+- **17.12.:** Ruhepuls 54, HRV 41. Einfahren 3 min @202 W: HF 158–159 (Mo 156–158, normal ~151). VO2 @305: **Satz 1 nach 12 Wdh. beendet** (Plateau ~300 W, Kadenz 100–105, HF 183 bei Wdh. 9, max 184), Rest Z2. HF je Wdh. ca. 3 Schläge über Montag. Fazit: Nachwirkung Infekt, VO2-Versuche bis nach der Entlastungswoche pausieren. Fr 18.12. Kraft +125 4×5, Bulgarian 2×22. KW 52 statt Entlastung normale Grundlagenwoche (Last nach Infekten niedrig, Test 29.12. hat eigenen Taper): Gym 22.–25.12. zu → Mo 21.12. Kraft, Di Z2 90, Mi SS 2×12, Fr 25.12. Z2 60, So 27.12. Z2 90, Mo 28.12. Openers.
 
 ## Offene Punkte
 

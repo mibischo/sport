@@ -11,7 +11,7 @@ Stand: 18.12.2026
 | FTP (intervals.icu) | 271 W | 30-min-Test indoor, 05.09.2026 (vor der Krankheit) |
 | CP geschätzt | 263–267 W | 2-Parameter-Modell aus 3/5/20 min, Saison 2026 |
 | W′ | 24,3 kJ in intervals.icu hinterlegt; passt zu CP 271 | CP-Subtraction-Plot, 16.11. |
-| Gewicht | 78,5 kg (13.12., neue Waage, morgens nackt nach dem WC) | September 76,5 kg; Ziel 2027 74 kg. Wochenschnitt zählt |
+| Gewicht | 78,9 kg (18.12.), 78,5 (12.–13.12.) | September 76,5 kg; Ziel 2027 74 kg. Wochenschnitt zählt |
 | CTL / ATL | 38,1 / 40,3 | 26.11. |
 | Ruhepuls | ~52 (28 Tage) | Garmin über intervals.icu |
 | HRV | 49 ms (30.11., erster Wert) | Venu 3S seit 29.11., Basis braucht ca. 3 Wochen |
@@ -32,11 +32,11 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 
 | Übung | Letzter Stand | Nächster Schritt |
 |---|---|---|
-| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. **15.12.: +120 kg 4×5 komplett**, RPE 5 (Aufwärmen 0×10, 40×5, 80×3) | +125 kg 4×5 |
-| RDL | **75 kg 3×5** (15.12.): „nicht schwer, aber nicht mehr ganz leicht“. Rücken kein Thema mehr | 75 kg halten oder 80 kg 3×5 |
-| Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6 (15.12.), „geht mehr“ | **2×22 kg 3×6** |
+| Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 15.12.: +120 4×5 RPE 5. **18.12.: +125 kg 4×5 komplett, „genau gepasst“**, RPE 5 | 21.12. (vor Test) +125 4×5 halten; danach +130 4×5 |
+| RDL | **80 kg 3×5** (18.12.): „nicht schwer“. Rücken kein Thema | 21.12. 80 halten; danach 85 kg 3×5 |
+| Einbeinige Kniebeuge (Bulgarian) | **2×22 kg 3×6** (18.12.) | 2×22 halten, dann 2×24 |
 | Leg Curl | 30 kg 3×10 (15.12.) | **gestrichen ab 18.12.** (Rückseite über RDL abgedeckt) |
-| Liegestütz | neu ab 18.12.: in den Hackenschmidt-Pausen je 1 Satz 10–15 | Wdh. steigern, später erhöhte Füße |
+| Liegestütz | 3×12 in den Hacken-Pausen (18.12.) | Wdh. steigern, später erhöhte Füße |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 
@@ -60,6 +60,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **15.12.:** Ruhepuls 57, HRV 39, 7,7 h Schlaf (Score 86). Morgens leichte Kopfschmerzen/Verspannung, vermutlich zu wenig getrunken. Kraft komplett, RPE 5 (Gefühl 3). Kraft motiviert ihn, Rolle derzeit nicht.
 - **16.12.:** Ruhepuls 53, HRV 44, 7,8 h Schlaf (Score 96). Kein Muskelkater nach 4×5. Recovery ausgelassen (Pause).
 - **17.12.:** Ruhepuls 54, HRV 41. Einfahren 3 min @202 W: HF 158–159 (Mo 156–158, normal ~151). VO2 @305: **Satz 1 nach 12 Wdh. beendet** (Plateau ~300 W, Kadenz 100–105, HF 183 bei Wdh. 9, max 184), Rest Z2. HF je Wdh. ca. 3 Schläge über Montag. Fazit: Nachwirkung Infekt, VO2-Versuche bis nach der Entlastungswoche pausieren. Fr 18.12. Kraft +125 4×5, Bulgarian 2×22. KW 52 statt Entlastung normale Grundlagenwoche (Last nach Infekten niedrig, Test 29.12. hat eigenen Taper): Gym 22.–25.12. zu → Mo 21.12. Kraft, Di Z2 90, Mi SS 2×12, Fr 25.12. Z2 60, So 27.12. Z2 90, Mo 28.12. Openers.
+- **18.12.:** Ruhepuls 52, HRV 41, 8,0 h Schlaf. Kraft komplett, RPE 5, 49 min.
 
 ## Offene Punkte
 

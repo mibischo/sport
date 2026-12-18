@@ -35,7 +35,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 | Hackenschmidt | 5RM-Test 24.11.: +120 sauber, +130 am Limit. 1RM ≈ 158 kg gesamt. 01.12.: +125 kg 5/5/4/5. **15.12.: +120 kg 4×5 komplett**, RPE 5 (Aufwärmen 0×10, 40×5, 80×3) | +125 kg 4×5 |
 | RDL | **75 kg 3×5** (15.12.): „nicht schwer, aber nicht mehr ganz leicht“. Rücken kein Thema mehr | 75 kg halten oder 80 kg 3×5 |
 | Einbeinige Kniebeuge (Bulgarian) | 2×20 kg 3×6 (15.12.), „geht mehr“ | **2×22 kg 3×6** |
-| Leg Curl | **30 kg 3×10** (15.12.) | 30 kg 3×12 |
+| Leg Curl | 30 kg 3×10 (15.12.) | **gestrichen ab 18.12.** (Rückseite über RDL abgedeckt) |
+| Liegestütz | neu ab 18.12.: in den Hackenschmidt-Pausen je 1 Satz 10–15 | Wdh. steigern, später erhöhte Füße |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 

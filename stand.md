@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 18.12.2026
+Stand: 20.12.2026
 
 ## Kennzahlen
 
@@ -61,6 +61,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **16.12.:** Ruhepuls 53, HRV 44, 7,8 h Schlaf (Score 96). Kein Muskelkater nach 4×5. Recovery ausgelassen (Pause).
 - **17.12.:** Ruhepuls 54, HRV 41. Einfahren 3 min @202 W: HF 158–159 (Mo 156–158, normal ~151). VO2 @305: **Satz 1 nach 12 Wdh. beendet** (Plateau ~300 W, Kadenz 100–105, HF 183 bei Wdh. 9, max 184), Rest Z2. HF je Wdh. ca. 3 Schläge über Montag. Fazit: Nachwirkung Infekt, VO2-Versuche bis nach der Entlastungswoche pausieren. Fr 18.12. Kraft +125 4×5, Bulgarian 2×22. KW 52 statt Entlastung normale Grundlagenwoche (Last nach Infekten niedrig, Test 29.12. hat eigenen Taper): Gym 22.–25.12. zu → Mo 21.12. Kraft, Di Z2 90, Mi SS 2×12, Fr 25.12. Z2 60, So 27.12. Z2 90, Mo 28.12. Openers.
 - **18.12.:** Ruhepuls 52, HRV 41, 8,0 h Schlaf. Kraft komplett, RPE 5, 49 min.
+- **20.12.:** Sohn (4) Schienbein gebrochen, Spaltgips. Trainingszeit in den nächsten Wochen unklar → Minimalmodus: kurze Rolleneinheiten zu Hause, Kraft wenn möglich, Test 29.12. nur wenn es passt, sonst Jänner.
 
 ## Offene Punkte
 

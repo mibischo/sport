@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 21.12.2026
+Stand: 22.12.2026
 
 ## Kennzahlen
 
@@ -63,6 +63,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **18.12.:** Ruhepuls 52, HRV 41, 8,0 h Schlaf. Kraft komplett, RPE 5, 49 min.
 - **20.12.:** Sohn (4) Schienbein gebrochen, Spaltgips. Trainingszeit in den nächsten Wochen unklar → Minimalmodus: kurze Rolleneinheiten zu Hause, Kraft wenn möglich, Test 29.12. nur wenn es passt, sonst Jänner.
 - **19.–21.12.:** Ruhepuls 49 → 46 → 47 (tiefste Werte seit Monaten), HRV 40 → 45 → 50. Infekt durch. Wochenende ohne Training (Sohn).
+- **22.12.:** Kraft: Hacken +125 4×5, RDL 80 3×5, Bulgarian 2×22 3×6, Liegestütz 15/15/12. RPE 5. **Im letzten Hacken-Satz kurzes Ziehen im rechten Adduktor/Leiste, bei Bulgarian nochmals gespürt.** Beobachten: Schmerz in Ruhe, beim Gehen/Stiegen, beim Zusammendrücken der Knie → Physio/Arzt. Bis schmerzfrei keine tiefen/schweren Beinübungen.
 
 ## Offene Punkte
 

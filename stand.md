@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 23.12.2026
+Stand: 24.12.2026
 
 ## Kennzahlen
 
@@ -65,6 +65,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **19.–21.12.:** Ruhepuls 49 → 46 → 47 (tiefste Werte seit Monaten), HRV 40 → 45 → 50. Infekt durch. Wochenende ohne Training (Sohn).
 - **22.12.:** Kraft: Hacken +125 4×5, RDL 80 3×5, Bulgarian 2×22 3×6, Liegestütz 15/15/12. RPE 5. **Im letzten Hacken-Satz kurzes Ziehen im rechten Adduktor/Leiste, bei Bulgarian nochmals gespürt.** Beobachten: Schmerz in Ruhe, beim Gehen/Stiegen, beim Zusammendrücken der Knie → Physio/Arzt. Bis schmerzfrei keine tiefen/schweren Beinübungen. Abends: Gehen und Ruhe schmerzfrei, Squeeze-Test im Sitzen (Fäuste zwischen den Knien) leicht schmerzhaft → vermutlich leichte Adduktorenzerrung. Rad ok wenn schmerzfrei, keine Kraft bis nach dem Test; Squeeze-Test täglich prüfen, ohne Besserung nach 5–7 Tagen → Physio.
 - **23.12.:** Pause, Sweetspot gestrichen. Adduktor morgens schmerzhaft, abends fast weg. Do 24.12. Z2 als Test am Rad; Test 29.12. nur bei schmerzfreiem Squeeze-Test (Entscheidung 27.12.).
+- **24.12.:** Ruhepuls 52, HRV 42. Squeeze-Test noch leicht schmerzhaft, sonst nichts. Z2 93 min, 155 W (in MyWhoosh 5 % runter), HF 151, Entkopplung 3,3 %, Kadenz 91, RPE 3. Zum Vergleich 22.11.: 166 W bei HF 142.
 
 ## Offene Punkte
 

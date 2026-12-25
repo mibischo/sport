@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 24.12.2026
+Stand: 25.12.2026
 
 ## Kennzahlen
 
@@ -23,7 +23,7 @@ Stand: 24.12.2026
 - **VO2 30/15:** 23.11. 3×13 @312 → 30/39, schlechte Nacht. 30.11. 3×13 @310 → 29/39 trotz guter Erholung, RPE 8 (310 zu hoch). 14.12. @305: Satz 1 13/13, Satz 2 nach 3 Wdh. abgebrochen (Infekt-Nachwirkung). 17.12. @305: Satz 1 nach 12 Wdh. beendet, Puls zu hoch. Neustart ab 04.01. mit 300 W, siehe VO2-Block.
 - **Sweetspot:** 26.11. 3×15 bei 246 W komplett, HF 169/174/174, Kadenz im 3. Intervall auf 92 gefallen (Muskelkater vom 5RM-Test). Ab 03.12. Schwelle 3×12.
 - **Z2:** 22.11. 90 min 166 W, HF 142, Entkopplung −1,3 %. Längste Fahrt der Saison 3:59 h (04.10., Nassfeld).
-- **Test 29.12.:** Coggan-Original (5 min all-out, 10 min locker, 20 min all-out), ca. 65 min. 5 min Start 310–315 W, ab Min. 3 steigern; 20 min Start 250–255 W, ab Min. 10 steigern. FTP = 20-min × 0,95. Der 5-min-Wert ersetzt den Jänner-Test. Verschieben auf 05.01. bei Krankheit/Ampel.
+- **Test 05.01.2027 (vom 29.12. verschoben, Adduktor):** Coggan-Original (5 min all-out, 10 min locker, 20 min all-out), ca. 65 min. 5 min Start 310–315 W, ab Min. 3 steigern; 20 min Start 250–255 W, ab Min. 10 steigern. FTP = 20-min × 0,95. Der 5-min-Wert ersetzt den Jänner-Test. Verschieben auf 05.01. bei Krankheit/Ampel.
 - **VO2-Block ab 04.01.:** 30/15 3×10 @300 → 3×12 → 3×13 @300 → @305 (KW05–06) → @310 (KW07). Nur steigern bei sauberer Einheit, RPE ≤ 8; geht 3×10 nicht → 290 W. 5×4 min ab 18.01. bei 88–91 % des neuen 5-min-Werts (ca. 280–290 W). Schwelle 94–96 % der neuen FTP. Start nur bei normalem Einfahrpuls (~151 bei 202 W). Retest 5 min Woche ab 22.02., Ziel 334 W.
 
 ## Kraft
@@ -66,6 +66,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **22.12.:** Kraft: Hacken +125 4×5, RDL 80 3×5, Bulgarian 2×22 3×6, Liegestütz 15/15/12. RPE 5. **Im letzten Hacken-Satz kurzes Ziehen im rechten Adduktor/Leiste, bei Bulgarian nochmals gespürt.** Beobachten: Schmerz in Ruhe, beim Gehen/Stiegen, beim Zusammendrücken der Knie → Physio/Arzt. Bis schmerzfrei keine tiefen/schweren Beinübungen. Abends: Gehen und Ruhe schmerzfrei, Squeeze-Test im Sitzen (Fäuste zwischen den Knien) leicht schmerzhaft → vermutlich leichte Adduktorenzerrung. Rad ok wenn schmerzfrei, keine Kraft bis nach dem Test; Squeeze-Test täglich prüfen, ohne Besserung nach 5–7 Tagen → Physio.
 - **23.12.:** Pause, Sweetspot gestrichen. Adduktor morgens schmerzhaft, abends fast weg. Do 24.12. Z2 als Test am Rad; Test 29.12. nur bei schmerzfreiem Squeeze-Test (Entscheidung 27.12.).
 - **24.12.:** Ruhepuls 52, HRV 42. Squeeze-Test noch leicht schmerzhaft, sonst nichts. Z2 93 min, 155 W (in MyWhoosh 5 % runter), HF 151, Entkopplung 3,3 %, Kadenz 91, RPE 3. Zum Vergleich 22.11.: 166 W bei HF 142.
+- **25.12.:** Test auf Di 05.01. verschoben. KW 53: Mo 28.12. Sweetspot 2×15 @235–240 (nur bei schmerzfreier Leiste), Di 29.12. Kraft, Mi Z2, Fr 01.01. Kraft, Sa Long 2:30, So Recovery. KW 01: Mo Openers, Di Test, Do 07.01. VO2 3×10 @300 (Schwelle KW 01 entfällt). Ab KW 02 Plan wie gehabt.
+- **Oberkörper:** Nutzer möchte Oberkörper aufbauen. Vorschlag: in beide Krafteinheiten (A: Bankdrücken + Klimmzug/Latzug, B: Schulterdrücken + Rudern, 3×6–12, 1–2 RIR), Gewicht bis März halten statt abnehmen. Noch nicht bestätigt.
 
 ## Offene Punkte
 
@@ -83,4 +85,4 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - 27.–29.11. Ausflug (Venedig), 29.11. optional locker
 - 30.11. VO2 3×13 @312 · 01.12. Kraft Maximalkraft Woche 2
 - 24.12. Vollmond (Schlaf beobachten)
-- 29.12. FTP-Test Coggan 5+20 (Openers 28.12.)
+- 05.01.2027 FTP-Test Coggan 5+20 (Openers 04.01.)

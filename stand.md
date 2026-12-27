@@ -69,7 +69,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **25.12.:** Test auf Di 05.01. verschoben. KW 53: Mo 28.12. Sweetspot 2×15 @235–240 (nur bei schmerzfreier Leiste), Di 29.12. Kraft, Mi Z2, Fr 01.01. Kraft, Sa Long 2:30, So Recovery. KW 01: Mo Openers, Di Test, Do 07.01. VO2 3×10 @300 (Schwelle KW 01 entfällt). Ab KW 02 Plan wie gehabt.
 - **Oberkörper:** Nutzer möchte Oberkörper aufbauen. Vorschlag: in beide Krafteinheiten (A: Bankdrücken + Klimmzug/Latzug, B: Schulterdrücken + Rudern, 3×6–12, 1–2 RIR), Gewicht bis März halten statt abnehmen. Noch nicht bestätigt.
 - **26.12.:** Kopfweh, kein Training, 5 km spazieren. Ruhepuls 52, HRV 45.
-- **27.12.:** Ruhepuls 49, HRV 52, 8,0 h Schlaf (Score 95). Z2 92 min, 159 W (wieder 5 % runter), HF 151, Entkopplung −0,5 %. **Adduktor rechts „macht noch immer Probleme“** (Tag 5) → Physio empfohlen, Sweetspot 28.12. nur wenn am Rad nichts spürbar.
+- **27.12.:** Ruhepuls 49, HRV 52, 8,0 h Schlaf (Score 95). Z2 92 min, 159 W (wieder 5 % runter), HF 151, Entkopplung −0,5 %. **Adduktor rechts „macht noch immer Probleme“** (Tag 5) → Physio empfohlen, Sweetspot 28.12. nur wenn am Rad nichts spürbar. Am Rad nicht spürbar, nur beim Squeeze-Test und bei manchen Bewegungen. **Vorgeschichte:** Frühjahr 2026 gleiche Stelle, einige Wochen Beschwerden nach Tragen der Tragkraftspritze (Feuerwehr-Bewerbsübung) → Schwachstelle, Physio dringend empfohlen; nach Abheilung Adduktorenkraft (Copenhagen Plank) als Vorbeugung.
 
 ## Offene Punkte
 

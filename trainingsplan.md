@@ -10,7 +10,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 | Wochen | Einheiten | Radstunden | Kraftstunden | TSS |
 |---|---|---|---|---|
-| 40 | 213 | 287 h | 46 h | 16453 |
+| 40 | 213 | 287 h | 44 h | 16369 |
 
 ## KW 37/2026 · 7.9.–13.9.
 
@@ -375,13 +375,13 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 <details><summary>Details zu den Schlüsseleinheiten</summary>
 
-**TEST Coggan 5+20 min** — FTP-Test nach Coggan, indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. Einfahren mit 2x1 min Steigerung, dann 5 min ALL-OUT, 10 min locker, 20 min ALL-OUT, ausfahren. Rund 65 min. 5 MIN: mit 310-315 W beginnen, ab Minute 3 steigern. 20 MIN: mit 250-255 W beginnen, ab Minute 10 steigern. AUSWERTUNG: FTP = 20-min-Schnitt x 0,95. Der 5-min-Wert ersetzt den 5-Min-Test im Jänner und ist die Basis für die 5x4 min. Die FTP liegt nach zwei Infekten vermutlich unter 271 W - das ist normal und gibt passende Zonen. Letzte Beinkraft spätestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an. Workout-Datei: workouts/test_coggan.zwo
+**TEST Coggan 5+20 min** — FTP-Test nach Coggan, indoor, MyWhoosh, gleiches Setup wie der 5-Min-Test. Einfahren mit 2x1 min Steigerung, dann 5 min ALL-OUT, 10 min locker, 20 min ALL-OUT, ausfahren. Rund 65 min. 5 MIN: mit 310-315 W beginnen, ab Minute 3 steigern. 20 MIN: mit 250-255 W beginnen, ab Minute 10 steigern. AUSWERTUNG: FTP = 20-min-Schnitt x 0,95. Der 5-min-Wert ersetzt den 5-Min-Test im Jänner und ist die Basis für die 5x4 min. Die FTP liegt nach zwei Infekten vermutlich unter 271 W - das ist normal und gibt passende Zonen. Vom 29.12. auf 05.01. verschoben (Adduktor). Letzte Beinkraft spätestens 02.01., leicht. Nur bei schmerzfreiem Squeeze-Test. Workout-Datei: workouts/test_coggan.zwo
 
 </details>
 
 ## KW 01/2027 · 4.1.–10.1.
 
-*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:50 h · **390 TSS**
+*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:35 h · **376 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -390,7 +390,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 2:30 | 2:30 | 122 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > VO2-Block. Start nur, wenn der Puls beim Einfahren wieder normal ist (etwa 151 bei 202 W), sonst eine Woche länger Sweetspot und Z2. 30/15 bewusst leicht: 3x10 bei 300 W. Steigern nur, wenn alle Wiederholungen sauber waren und RPE höchstens 8 war; geht 3x10 nicht, auf 290 W runter. Schwelle bei 94-96 % der neuen FTP vom 29.12.
 
@@ -404,7 +404,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 02/2027 · 11.1.–17.1.
 
-*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:50 h · **390 TSS**
+*Konzentrierter VO2-Block* — Rad 5:46 h · Kraft 1:35 h · **376 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -413,7 +413,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 2:30 | 2:30 | 122 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > 30/15 auf 3x11-12 verlängern, Leistung gleich. Nur steigern, wenn KW01 sauber war.
 
@@ -427,7 +427,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 03/2027 · 18.1.–24.1.
 
-*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:50 h · **410 TSS**
+*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:35 h · **396 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -436,7 +436,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 2:45 | 2:45 | 135 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > Beide Keys jetzt VO2 - die härteste Woche des Blocks. 30/15 jetzt 3x13 bei 300 W, dazu ab 18.1. 5x4 min bei 88-91 % des neuen 5-min-Werts (voraussichtlich 280-290 W).
 
@@ -470,7 +470,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 05/2027 · 1.2.–7.2.
 
-*Konzentrierter VO2-Block* — Rad 6:10 h · Kraft 1:50 h · **414 TSS**
+*Konzentrierter VO2-Block* — Rad 6:10 h · Kraft 1:35 h · **400 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -479,7 +479,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 2:45 | 2:45 | 135 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > Nach der Entlastung 30/15 bei 305 W - nur wenn 3x13 bei 300 W sauber war. Schwelle 3x15.
 
@@ -493,7 +493,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 06/2027 · 8.2.–14.2.
 
-*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:50 h · **410 TSS**
+*Konzentrierter VO2-Block* — Rad 6:05 h · Kraft 1:35 h · **396 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -502,7 +502,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 2:45 | 2:45 | 135 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > Februar. Letztes Jahr null Trainingstage in diesem Monat. Mindestziel: 16.
 
@@ -516,7 +516,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 
 ## KW 07/2027 · 15.2.–21.2.
 
-*Konzentrierter VO2-Block* — Rad 6:25 h · Kraft 1:50 h · **426 TSS**
+*Konzentrierter VO2-Block* — Rad 6:25 h · Kraft 1:35 h · **412 TSS**
 
 | Einheit | Dauer | TSS | |
 |---|---|---|---|
@@ -525,7 +525,7 @@ Zwei Regeln gelten immer: zwischen zwei harten Einheiten liegt mindestens ein Ta
 | Long Endurance 3:00 | 3:00 | 147 |  |
 | Recovery | 0:50 | 25 |  |
 | Krafttraining | 0:55 | 28 |  |
-| Krafttraining | 0:55 | 28 |  |
+| Krafttraining | 0:40 | 14 |  |
 
 > Höchste Belastung des Winters. 310 W nur nach zwei sauberen Einheiten bei 305 W.
 

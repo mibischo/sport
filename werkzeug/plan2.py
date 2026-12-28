@@ -107,6 +107,14 @@ K_AA = "Gewoehnungsphase: 2-3 Saetze x 12-15 Wdh., 50-60 % der Maximallast, voll
 K_UE = "Uebergang: 3-4 Saetze x 8-12 Wdh., 70-80 %. Last deutlich hoch."
 K_MAX = "Maximalkraft: 3-4 Saetze x 4-6 Wdh., 85-90 %. Volle Pausen 3-4 min zwischen den Saetzen."
 K_ERH = "Erhalt: 3 Saetze x 4-5 Wdh., 85 %. Reduzieren, nicht weglassen."
+K_A = ("KRAFT A - Beine schwer + Oberkoerper. Beine: Hackenschmidt 4x5, RDL 3x5, Bulgarian 3x6 "
+       "(Gewichte laut stand.md, 1-2 Wdh. Reserve, Leiste: Schmerz max. 2-3/10). "
+       "Oberkoerper in den Pausen: Druecken (z. B. Bankdruecken) 3x6-10 und Ziehen (z. B. Latzug/Klimmzug) "
+       "3x6-10. Uebungsauswahl Oberkoerper noch offen.")
+K_B = ("KRAFT B - Oberkoerper, Beine frei. Druecken (z. B. Schulterdruecken) 3x8-10, Ziehen (z. B. Rudern) "
+       "3x8-12, Liegestuetz 2x max-2, Rumpf (Plank/Seitstuetz). Keine schweren Beinuebungen: der Tag zaehlt "
+       "fuer die Beine als Erholung. Copenhagen Plank erst, wenn die Leiste ausgeheilt ist. "
+       "Uebungsauswahl Oberkoerper noch offen.")
 
 W = []  # (isoyear, week, phase, [sessions], fokus)
 
@@ -287,7 +295,8 @@ add(2026, 53, "mess", [
       "AUSWERTUNG: FTP = 20-min-Schnitt x 0,95. Der 5-min-Wert ersetzt den 5-Min-Test im Jaenner "
       "und ist die Basis fuer die 5x4 min. Die FTP liegt nach zwei Infekten vermutlich unter 271 W - "
       "das ist normal und gibt passende Zonen. "
-      "Letzte Beinkraft spaetestens 26.12. Verschieben auf 05.01., wenn krank oder Ruhepuls-Ampel an.", key=True),
+      "Vom 29.12. auf 05.01. verschoben (Adduktor). Letzte Beinkraft spaetestens 02.01., leicht. "
+      "Nur bei schmerzfreiem Squeeze-Test.", key=True),
     lang(2, 30), z2(75), locker(60), KRAFT(45, K_MAX)],
     "Testwoche zwischen den Jahren (28.12.-03.01.). Bewusst hier: nach der Weihnachtswoche "
     "bist du frisch (TSB projiziert +8 bis +12), aber noch nicht abgestumpft. Am Blockende "
@@ -311,7 +320,7 @@ VO = [(1, r3015(3, 10, 300), schwelle(3, 12), lang(2, 30),
       (7, r3015(3, 13, 310), schwelle(3, 15), lang(3, 0),
        "Hoechste Belastung des Winters. 310 W nur nach zwei sauberen Einheiten bei 305 W.")]
 for w, k1, k2, lg, fok in VO:
-    add(2027, w, "vo2", [k1, k2, lg, locker(50), KRAFT(55, K_MAX), KRAFT(55, K_MAX)], fok)
+    add(2027, w, "vo2", [k1, k2, lg, locker(50), KRAFT(55, K_A), KRAFT(40, K_B)], fok)
 add(2027, 4, "rec", [vo2(2, 4, "105"), z2(90), z2(75), locker(60), KRAFT(45, K_ERH)],
     "Entlastung. Kein harter Reiz — die Anpassung passiert genau jetzt.")
 add(2027, 8, "rec",

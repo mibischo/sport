@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 27.12.2026
+Stand: 28.12.2026
 
 ## Kennzahlen
 
@@ -70,6 +70,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **Oberkörper:** Nutzer möchte Oberkörper aufbauen. Vorschlag: in beide Krafteinheiten (A: Bankdrücken + Klimmzug/Latzug, B: Schulterdrücken + Rudern, 3×6–12, 1–2 RIR), Gewicht bis März halten statt abnehmen. Noch nicht bestätigt.
 - **26.12.:** Kopfweh, kein Training, 5 km spazieren. Ruhepuls 52, HRV 45.
 - **27.12.:** Ruhepuls 49, HRV 52, 8,0 h Schlaf (Score 95). Z2 92 min, 159 W (wieder 5 % runter), HF 151, Entkopplung −0,5 %. **Adduktor rechts „macht noch immer Probleme“** (Tag 5) → Physio empfohlen, Sweetspot 28.12. nur wenn am Rad nichts spürbar. Am Rad nicht spürbar, nur beim Squeeze-Test und bei manchen Bewegungen. **Vorgeschichte:** Frühjahr 2026 gleiche Stelle, einige Wochen Beschwerden nach Tragen der Tragkraftspritze (Feuerwehr-Bewerbsübung) → Schwachstelle, Physio dringend empfohlen; nach Abheilung Adduktorenkraft (Copenhagen Plank) als Vorbeugung. Bulgarian ohne Gewicht schmerzfrei. Schmerz v. a. beim Gehen in der Abstoßphase (Bein hinten, Hüftstreckung) → passt auch zu Hüftbeuger/vorderer Leiste, nicht nur Adduktor → Physio zur Abklärung.
+- **28.12.:** Ruhepuls 53, HRV 42. Sweetspot 2×15 @238: MyWhoosh-Disconnect nach Satz 1 (nicht gespeichert, laut Nutzer HF-Schnitt 169). Satz 2 neu gestartet: ca. 11–15 min @236 W, HF 164→173 (max 176), Kadenz 94, RPE 6. Vergleich 26.11.: 246 W bei HF 169/174/174 → aktuell ca. 10 W weniger bei gleichem Puls.
 
 ## Offene Punkte
 

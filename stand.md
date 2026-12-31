@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 29.12.2026
+Stand: 31.12.2026
 
 ## Kennzahlen
 
@@ -73,6 +73,8 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **28.12.:** Ruhepuls 53, HRV 42. Sweetspot 2×15 @238: MyWhoosh-Disconnect nach Satz 1 (nicht gespeichert, laut Nutzer HF-Schnitt 169). Satz 2 neu gestartet: ca. 11–15 min @236 W, HF 164→173 (max 176), Kadenz 94, RPE 6. Vergleich 26.11.: 246 W bei HF 169/174/174 → aktuell ca. 10 W weniger bei gleichem Puls.
 - **Wochenstruktur VO2-Block (ab KW 01):** Mo Key, Di **Kraft A** (Beine schwer + Oberkörper), Mi Z2, Do Key, Fr **Kraft B** (nur Oberkörper + Rumpf, Beine frei), Sa lang, So frei/locker. Grund: Nutzer erholt sich langsam, zwei Einheiten pro Tag nicht möglich → schwere Beinkraft nur 1×/Woche. Oberkörper-Übungsauswahl noch offen (Nutzer schaut sich das an).
 - **29.12.:** Ruhepuls 54, HRV 40, Gewicht 78,1. Kraft: Hacken +100 3×5, RDL 80 3×5, **Bulgarian 2×22 3×6** (geplant 2×10). **Gegen Ende zwickte der Adduktor wieder – nur am belasteten vorderen Bein (tiefe Hüftbeugung), nicht hinten.** RPE 4. Fr 01.01. → nur Oberkörper/Rumpf, keine Beine. Test 05.01. nur bei schmerzfreiem Squeeze-Test. Physio dringend.
+- **30.12.:** keine Zeit, Pause. Ruhepuls 50, HRV 48.
+- **31.12.:** Ruhepuls 51, HRV 48. **Long 2:33 h**, 160 W (3 % runter), NP 163, HF 150 (max 163), **Entkopplung −2,3 %**, Kadenz 88, RPE 3, Belastung 92. Längste Rollenfahrt des Winters; Z2-Effizienz besser als 24.12. (155 W / HF 151).
 
 ## Offene Punkte
 

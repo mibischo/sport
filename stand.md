@@ -2,7 +2,7 @@
 
 Wird nach jeder Auswertung aktualisiert. Die Regeln und Abläufe dazu stehen im Skill „trainingssteuerung“; die lange Saisonanalyse in `analyse.md`.
 
-Stand: 31.12.2026
+Stand: 01.01.2027
 
 ## Kennzahlen
 
@@ -36,7 +36,11 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 | RDL | **80 kg 3×5** (18.12.): „nicht schwer“. Rücken kein Thema | 21.12. 80 halten; danach 85 kg 3×5 |
 | Einbeinige Kniebeuge (Bulgarian) | **2×22 kg 3×6** (18.12.) | 2×22 halten, dann 2×24 |
 | Leg Curl | 30 kg 3×10 (15.12.) | **gestrichen ab 18.12.** (Rückseite über RDL abgedeckt) |
-| Liegestütz | 3×12 in den Hacken-Pausen (18.12.) | Wdh. steigern, später erhöhte Füße |
+| Liegestütz | 3×15 (01.01.) | Füße erhöht 3×10–12 |
+| KH-Rudern einarmig | 15 kg 3×12 (01.01., zu Hause) | 17,5–20 kg 3×8–10 |
+| KH-Schulterdrücken sitzend | 6,5 kg 3×12 (01.01.) | 8 kg 3×10 |
+| Reverse Fly | 4 kg 12/10/10 (01.01.) | 4 kg 3×12 |
+| Plank | 3×1 min (01.01.) | Seitstütz dazu, wenn Leiste ok |
 | Beinpresse | 128 kg 3×10 (10.11.) | derzeit durch Hackenschmidt ersetzt |
 | Langhantel-Kniebeuge | ausgesetzt seit 27.10. (Rücken) | frühestens Dezember, dann Front Squat auf Box |
 
@@ -75,6 +79,7 @@ Hackenschmidt (gym80): **Schlitten 15 kg** (im Studio erfragt). Gewichte immer a
 - **29.12.:** Ruhepuls 54, HRV 40, Gewicht 78,1. Kraft: Hacken +100 3×5, RDL 80 3×5, **Bulgarian 2×22 3×6** (geplant 2×10). **Gegen Ende zwickte der Adduktor wieder – nur am belasteten vorderen Bein (tiefe Hüftbeugung), nicht hinten.** RPE 4. Fr 01.01. → nur Oberkörper/Rumpf, keine Beine. Test 05.01. nur bei schmerzfreiem Squeeze-Test. Physio dringend.
 - **30.12.:** keine Zeit, Pause. Ruhepuls 50, HRV 48.
 - **31.12.:** Ruhepuls 51, HRV 48. **Long 2:33 h**, 160 W (3 % runter), NP 163, HF 150 (max 163), **Entkopplung −2,3 %**, Kadenz 88, RPE 3, Belastung 92. Längste Rollenfahrt des Winters; Z2-Effizienz besser als 24.12. (155 W / HF 151).
+- **01.01.:** Ruhepuls 55, HRV 35, 10 h Schlaf aber Score 67 (Silvester). Kraft B zu Hause (nur Oberkörper), RPE 5, 42 min.
 
 ## Offene Punkte
 
